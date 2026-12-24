@@ -1,0 +1,30 @@
+[Prowler Overhaul](../README.md) / [Wiki](README.md) / Playing online
+
+<details>
+<summary><b>All wiki pages</b></summary>
+
+- **Getting started:** [Installation](installation.md) · [Settings](settings.md) · [Controls](controls.md)
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Fury](fury.md) · [Move damage](move-damage.md)
+- **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
+- **Help and more:** **Playing online** · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
+
+</details>
+
+# Playing online
+
+**Play with people who have the same version of the mod.** Protection's new moves haven't been tested online yet, so if you try them with friends, tell us what you both saw.
+
+If someone in your hunt doesn't have the mod, or has another version:
+
+- They see your honed weapon as a placeholder called "Hello", and it deals less damage on their side.
+- Your damage can be lower for them, or not count at all.
+- They may see different animations than you do.
+
+> [!IMPORTANT]
+> Please don't take this mod into random hubs without asking first.
+
+Protection Toggles don't sync between players yet. That's [planned](roadmap.md).
+
+---
+
+[← Honed weapons](honed-weapons.md) · [Wiki](README.md) · [Troubleshooting and known issues →](troubleshooting.md)
