@@ -1,5 +1,18 @@
 # Changelog
 
+## Alpha 0.0.9
+
+### Honed weapons
+
+Honed weapons clashed with mods that add Palico weapons of their own, like Definitive Edition. They have their own place now, with lots of room.
+
+- The ones you already have come along by themselves.
+- Playing online? Everyone needs this version to see each other's honed weapons.
+
+### Easier to read
+
+Buttons and bias icons on these pages show in their own colors now. Thanks to Rith for pointing it out!
+
 ## Alpha 0.0.8
 
 ### Protection, polished
