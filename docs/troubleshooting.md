@@ -32,6 +32,9 @@ Check [Protection Toggles](settings.md#protection-toggles). If they're on, the `
 **<img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> menu looks wrong, or Palico weapon stats don't match.**
 Another mod may change the same menu or the same weapons. Mods that replace the Palico info menu, or the Smithy and Trader shop windows, can clash with this one. Load Prowler Overhaul last, or try without the other mod.
 
+**I use Definitive Edition, or another mod with Palico weapons of its own.**
+Update to alpha 0.0.9 or later: before that, honed weapons used the same slots as those mods. Playing with both hasn't been tested yet, so tell us how it goes.
+
 **I can only forge the first Deviant piece.**
 That's on purpose, the rest are [upgrades](upgrade-equipment.md#deviant-gear). You can turn it off.
 
