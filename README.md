@@ -3,7 +3,7 @@
 <p align="center">A Palico and Prowler overhaul for <b>Monster Hunter Generations Ultimate</b> on the PC recomp (<a href="https://github.com/morerokk/MHGURecomp">MHGURecomp</a>).</p>
 
 <p align="center">
-<b><a href="../../releases/latest">⬇ Download the latest release</a></b> · <a href="docs/README.md">Wiki</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="https://gamebanana.com/mods/760433">GameBanana</a>
+<b><a href="../../releases/latest">Download the latest release</a></b> · <a href="docs/README.md">Wiki</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="https://gamebanana.com/mods/760433">GameBanana</a>
 </p>
 
 <p align="center"><img src="media/title_intro.gif" alt="The Prowler Overhaul plank lands on the title screen"></p>
@@ -18,17 +18,18 @@ Prowler Overhaul makes playing as a Prowler a full way to play MHGU, from Low Ra
 
 ## What's in it
 
-| | Where to read more |
+| Page | What it is |
 |---|---|
-| ⚔️ **A whole new moveset for Protection.** Slow, heavy swings you can charge, a parry with its own follow-ups, and a whirl for Fury. | [Protection](docs/protection.md) |
-| 🦴 **One Paw Excavator.** Dig up a tusk, a rock, a bomb or even pants, carry it around and throw it. | [One Paw Excavator](docs/one-paw-excavator.md) |
-| 💣 **Bombing's adept roll and the Adept Dive.** Faster, tighter, and with a new attack out of it. | [Bombing](docs/bombing.md) |
-| 🔥 **Fury you can see.** Steam shows the hidden meter, for every bias. | [Fury](docs/fury.md) |
-| 🧠 **Up to 12 skills** and twice the lesson slots. | [Skill slots and lessons](docs/skill-slots.md) |
-| 🎓 **Mastery.** Teach a Palico any skill or support move, DLC skills included. | [Mastery](docs/mastery.md) |
-| 🔨 **Upgrade Equipment.** Turn a piece you own into the next one on its line. | [Upgrade Equipment](docs/upgrade-equipment.md) |
-| ✨ **59 honed weapons.** Event and collab weapons that keep up in G Rank. | [Honed weapons](docs/honed-weapons.md) |
-| 📊 **New weapon stats and move damage**, for every bias. | [Move damage](docs/move-damage.md) |
+| <img src="media/icons/protection.png" height="28" align="absmiddle" alt="">**[Protection](docs/protection.md)** | A whole new moveset: slow, heavy swings you can charge, a parry with its own follow-ups, and a whirl for Fury. |
+| <img src="media/icons/pickaxe.png" height="28" align="absmiddle" alt="">**[One&nbsp;Paw&nbsp;Excavator](docs/one-paw-excavator.md)** | Dig up a tusk, a rock, a bomb or even pants, carry it around and throw it. |
+| <img src="media/icons/bombing.png" height="28" align="absmiddle" alt="">**[Bombing](docs/bombing.md)** | A faster, tighter adept roll, and the Adept Dive, a new attack out of it. |
+| <img src="media/icons/angry.png" height="28" align="absmiddle" alt="">**[Fury](docs/fury.md)** | Steam shows the hidden meter, for every bias. |
+| <img src="media/icons/felyne.png" height="28" align="absmiddle" alt="">**[Skill&nbsp;slots](docs/skill-slots.md)** | Up to 12 skills, and twice the lesson slots. |
+| <img src="media/icons/book.png" height="28" align="absmiddle" alt="">**[Mastery](docs/mastery.md)** | Teach a Palico any skill or support move, DLC skills included. |
+| <img src="media/icons/hammer.png" height="28" align="absmiddle" alt="">**[Upgrade&nbsp;Equipment](docs/upgrade-equipment.md)** | Turn a piece you own into the next one on its line. |
+| <img src="media/icons/sword.png" height="28" align="absmiddle" alt="">**[Honed&nbsp;weapons](docs/honed-weapons.md)** | 59 event and collab weapons that keep up in G Rank. |
+| <img src="media/icons/up.png" height="28" align="absmiddle" alt="">**[Move&nbsp;damage](docs/move-damage.md)** | New weapon stats and move damage, for every bias. |
+| <img src="media/icons/glove.png" height="28" align="absmiddle" alt="">**[Controls](docs/controls.md)** | Every move of all 8 biases, on one page. |
 
 ## A quick look
 
