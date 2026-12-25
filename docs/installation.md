@@ -10,7 +10,7 @@
 
 </details>
 
-# Installation
+# <img src="../media/icons/box.png" height="44" align="absmiddle" alt="">Installation
 
 ## What you need
 

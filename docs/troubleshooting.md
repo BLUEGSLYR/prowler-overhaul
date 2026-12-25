@@ -10,7 +10,7 @@
 
 </details>
 
-# Troubleshooting and known issues
+# <img src="../media/icons/question.png" height="44" align="absmiddle" alt="">Troubleshooting and known issues
 
 ## Fixes for common problems
 
@@ -29,7 +29,7 @@ It unlocks at G Rank. [Mastery before G Rank](settings.md) opens it earlier. It'
 **Protection still has its old moves.**
 Check [Protection Toggles](settings.md#protection-toggles). If they're on, the `partial` folder inside `romfs\nativeNX` is probably missing: copy the whole mod folder again.
 
-**A menu looks wrong, or Palico weapon stats don't match.**
+**<img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> menu looks wrong, or Palico weapon stats don't match.**
 Another mod may change the same menu or the same weapons. Mods that replace the Palico info menu, or the Smithy and Trader shop windows, can clash with this one. Load Prowler Overhaul last, or try without the other mod.
 
 **I can only forge the first Deviant piece.**

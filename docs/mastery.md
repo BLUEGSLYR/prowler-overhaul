@@ -10,7 +10,7 @@
 
 </details>
 
-# Mastery
+# <img src="../media/icons/book.png" height="44" align="absmiddle" alt="">Mastery
 
 A new option at the Palico Dojo. It teaches a Palico any skill or support move, DLC skills included.
 

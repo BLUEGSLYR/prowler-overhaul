@@ -10,7 +10,7 @@
 
 </details>
 
-# Settings
+# <img src="../media/icons/tools.png" height="44" align="absmiddle" alt="">Settings
 
 **Options > Mod Options > Prowler Rework.** This page needs [Purple-lib](https://gamebanana.com/mods/740376). Without it, everything runs on the default settings.
 
@@ -18,7 +18,7 @@
 
 | Entry | What it does | Default |
 |---|---|---|
-| **New/Changed content** | The in-game guide: what the mod adds, every changed move next to its vanilla number, and the controls of all 8 biases (press R). | |
+| **New/Changed content** | The in-game guide: what the mod adds, every changed move next to its vanilla number, and the controls of all 8 biases (press <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R">). | |
 | **Changelog** | What changed in each release, back to the first one. | |
 | **Protection Toggles** | Turns Protection's new moves on or off. | Both on |
 | **Fury** | The steam, and how Fighting fills its meter. | Both on |
@@ -30,8 +30,8 @@
 
 | Switch | On | Off |
 |---|---|---|
-| **Surge Slash** | The charged X moves, Wrath, the parry moves, the guard, and the heavy way Protection stands, walks, runs and rolls | The original moveset |
-| **One Paw Excavator** | A digs something up to carry and throw | A throws boomerangs |
+| **Surge Slash** | The charged <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> moves, Wrath, the parry moves, the guard, and the heavy way Protection stands, walks, runs and rolls | The original moveset |
+| **One Paw Excavator** | <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> digs something up to carry and throw | <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> throws boomerangs |
 
 The two are separate, so you can mix them. The in-game controls follow what you pick.
 

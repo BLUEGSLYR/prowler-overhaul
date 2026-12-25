@@ -10,7 +10,7 @@
 
 </details>
 
-# Skill slots and lessons
+# <img src="../media/icons/felyne.png" height="44" align="absmiddle" alt="">Skill slots and lessons
 
 ## Up to 12 skills
 

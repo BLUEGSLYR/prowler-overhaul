@@ -10,9 +10,9 @@
 
 </details>
 
-# Fury
+# <img src="../media/icons/angry.png" height="44" align="absmiddle" alt="">Fury
 
-Fury is a meter that builds up while you fight, for every bias. When it's full, your Prowler enters Felyne Fury for a while. Your Support Gauge fills faster, you dash faster, and X + A starts your Fury moves.
+Fury is a meter that builds up while you fight, for every bias. When it's full, your Prowler enters Felyne Fury for a while. Your Support Gauge fills faster, you dash faster, and <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> starts your Fury moves.
 
 The game never shows you that meter. This mod does.
 

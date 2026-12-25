@@ -10,7 +10,7 @@
 
 </details>
 
-# What's planned
+# <img src="../media/icons/map.png" height="44" align="absmiddle" alt="">What's planned
 
 - A new moveset for **Fighting** bias, lighter and quicker than Protection's
 - Finishing **Bombing**'s moveset

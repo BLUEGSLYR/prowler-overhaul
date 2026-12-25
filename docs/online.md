@@ -10,7 +10,7 @@
 
 </details>
 
-# Playing online
+# <img src="../media/icons/speech.png" height="44" align="absmiddle" alt="">Playing online
 
 **Play with people who have the same version of the mod.** Protection's new moves haven't been tested online yet, so if you try them with friends, tell us what you both saw.
 

@@ -8,38 +8,39 @@ Everything the mod adds or changes, one page for each part. Most of it is in the
 
 | Page | What's on it |
 |---|---|
-| [Installation](installation.md) | Install, update, uninstall, and what happens to your save |
-| [Settings](settings.md) | Everything on the Prowler Rework page in Mod Options |
-| [Controls](controls.md) | Every move of all 8 biases |
+| <img src="../media/icons/box.png" height="28" align="absmiddle" alt="">[Installation](installation.md) | Install, update, uninstall, and what happens to your save |
+| <img src="../media/icons/tools.png" height="28" align="absmiddle" alt="">[Settings](settings.md) | Everything on the Prowler Rework page in Mod Options |
+| <img src="../media/icons/glove.png" height="28" align="absmiddle" alt="">[Controls](controls.md) | Every move of all 8 biases |
 
 ## Playing a Prowler
 
 | Page | What's on it |
 |---|---|
-| [Protection](protection.md) | The whole new moveset |
-| [One Paw Excavator](one-paw-excavator.md) | Protection's A button: dig it up, throw it |
-| [Bombing](bombing.md) | The adept roll and the Adept Dive |
-| [Fury](fury.md) | The steam, and how to fill the meter |
-| [Move damage](move-damage.md) | Vanilla and new numbers for every move |
+| <img src="../media/icons/protection.png" height="28" align="absmiddle" alt="">[Protection](protection.md) | The whole new moveset |
+| <img src="../media/icons/pickaxe.png" height="28" align="absmiddle" alt="">[One&nbsp;Paw&nbsp;Excavator](one-paw-excavator.md) | Protection's A button: dig it up, throw it |
+| <img src="../media/icons/bombing.png" height="28" align="absmiddle" alt="">[Bombing](bombing.md) | The adept roll and the Adept Dive |
+| <img src="../media/icons/angry.png" height="28" align="absmiddle" alt="">[Fury](fury.md) | The steam, and how to fill the meter |
+| <img src="../media/icons/up.png" height="28" align="absmiddle" alt="">[Move&nbsp;damage](move-damage.md) | Vanilla and new numbers for every move |
 
 ## Palicos and gear
 
 | Page | What's on it |
 |---|---|
-| [Skill slots and lessons](skill-slots.md) | 12 skills, 4 + 4 lesson slots |
-| [Mastery](mastery.md) | Teach any skill or support move, with every price |
-| [Upgrade Equipment](upgrade-equipment.md) | The Smithy option, crowns and Deviant gear |
-| [Honed weapons](honed-weapons.md) | All 59, with stats and costs |
+| <img src="../media/icons/felyne.png" height="28" align="absmiddle" alt="">[Skill&nbsp;slots&nbsp;and&nbsp;lessons](skill-slots.md) | 12 skills, 4 + 4 lesson slots |
+| <img src="../media/icons/book.png" height="28" align="absmiddle" alt="">[Mastery](mastery.md) | Teach any skill or support move, with every price |
+| <img src="../media/icons/hammer.png" height="28" align="absmiddle" alt="">[Upgrade&nbsp;Equipment](upgrade-equipment.md) | The Smithy option, crowns and Deviant gear |
+| <img src="../media/icons/sword.png" height="28" align="absmiddle" alt="">[Honed&nbsp;weapons](honed-weapons.md) | All 59, with stats and costs |
 
 ## Help and more
 
 | Page | What's on it |
 |---|---|
-| [Playing online](online.md) | Who can play together |
-| [Troubleshooting and known issues](troubleshooting.md) | When something doesn't work |
-| [Reporting bugs and feedback](reporting-bugs.md) | How to send a report we can use |
-| [What's planned](roadmap.md) | What comes next |
-| [Credits](credits.md) | Who made it, and how |
+| <img src="../media/icons/speech.png" height="28" align="absmiddle" alt="">[Playing&nbsp;online](online.md) | Who can play together |
+| <img src="../media/icons/question.png" height="28" align="absmiddle" alt="">[Troubleshooting&nbsp;and&nbsp;known&nbsp;issues](troubleshooting.md) | When something doesn't work |
+| <img src="../media/icons/bug.png" height="28" align="absmiddle" alt="">[Reporting&nbsp;bugs&nbsp;and&nbsp;feedback](reporting-bugs.md) | How to send a report we can use |
+| <img src="../media/icons/map.png" height="28" align="absmiddle" alt="">[What's&nbsp;planned](roadmap.md) | What comes next |
+| <img src="../media/icons/happy.png" height="28" align="absmiddle" alt="">[Credits](credits.md) | Who made it, and how |
+| <img src="../media/icons/paper.png" height="28" align="absmiddle" alt="">[Changelog](../CHANGELOG.md) | What changed in each release |
 
 ## New here?
 

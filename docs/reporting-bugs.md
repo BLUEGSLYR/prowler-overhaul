@@ -10,7 +10,7 @@
 
 </details>
 
-# Reporting bugs and feedback
+# <img src="../media/icons/bug.png" height="44" align="absmiddle" alt="">Reporting bugs and feedback
 
 Bug reports and feedback go to the **Prowler Overhaul thread** on the GU modding Discord, under releases. No Discord? Leave a comment on [GameBanana](https://gamebanana.com/mods/760433).
 

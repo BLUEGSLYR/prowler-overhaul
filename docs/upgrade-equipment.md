@@ -10,7 +10,7 @@
 
 </details>
 
-# Upgrade Equipment
+# <img src="../media/icons/hammer.png" height="44" align="absmiddle" alt="">Upgrade Equipment
 
 A new option at the Palico Smithy. It turns a weapon, head or body piece you own into the next one on its line.
 

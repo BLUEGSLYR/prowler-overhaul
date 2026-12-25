@@ -10,9 +10,9 @@
 
 </details>
 
-# One Paw Excavator
+# <img src="../media/icons/pickaxe.png" height="44" align="absmiddle" alt="">One Paw Excavator
 
-Protection's A button. Your Prowler digs something up instead of throwing a boomerang.
+Protection's <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> button. Your Prowler digs something up instead of throwing a boomerang.
 
 <p align="center"><img src="../media/one_paw_excavator_demonstration.gif" alt="One Paw Excavator"></p>
 
@@ -20,12 +20,12 @@ Protection's A button. Your Prowler digs something up instead of throwing a boom
 
 | Do this | What happens |
 |---|---|
-| **A** | Dig something up. Then carry it around as you like. |
-| **X** or **A** | Throw it. |
-| **Hold X** or **A** | Charge the throw: faster and stronger. |
-| **R** while charging | Aim. |
-| **Hold A from the start** | Dig and charge in one go. Let go to throw. |
-| **B** | Drop it and roll. |
+| <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Dig something up. Then carry it around as you like. |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> or <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Throw it. |
+| **Hold <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X">** or <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Charge the throw: faster and stronger. |
+| <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R"> while charging | Aim. |
+| **Hold <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> from the start** | Dig and charge in one go. Let go to throw. |
+| <img src="../media/icons/btn_b.png" height="24" align="absmiddle" alt="B"> | Drop it and roll. |
 
 ## What you can find
 

@@ -10,7 +10,7 @@
 
 </details>
 
-# Protection
+# <img src="../media/icons/protection.png" height="44" align="absmiddle" alt="">Protection
 
 Protection has a whole new moveset. It swings its weapon like a great sword now: slow, heavy and charged, with new animations, effects and sounds.
 
@@ -20,13 +20,13 @@ Like the old moves better? You can turn Surge Slash and One Paw Excavator off se
 
 ## Surge Slash
 
-The new X combo has three slashes: **Falling Slash > Vortex Slash > Rising Slash**.
+The new <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> combo has three slashes: **Falling Slash > Vortex Slash > Rising Slash**.
 
 <p align="center"><img src="../media/x_surge_slash_combo.gif" alt="Surge Slash combo"></p>
 
-- **Hold X** to charge any of them, up to 3 levels.
+- **Hold <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X">** to charge any of them, up to 3 levels.
 - **Aim** with the left stick while the slash winds up.
-- **Left stick + X** steps forward into a Falling Slash. It works out of a run with the weapon sheathed, too.
+- <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> + <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> steps forward into a Falling Slash. It works out of a run with the weapon sheathed, too.
 
 <p align="center"><img src="../media/surge_slash_charged.gif" alt="Surge Slash, every hit charged"></p>
 
@@ -37,7 +37,7 @@ The new X combo has three slashes: **Falling Slash > Vortex Slash > Rising Slash
 - **Hold a direction as you block**, and your Prowler turns that way while the guard goes up.
 - **Shuffle and turn** with the left stick while blocking.
 - **Guard Parry:** block just as you get hit.
-- **A while blocking** gives you one more try at the parry.
+- **<img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> while blocking** gives you one more try at the parry.
 
 <p align="center"><img src="../media/guard_walk_heavy_roll.gif" alt="Walking with the guard up, and the heavy roll"></p>
 
@@ -45,19 +45,19 @@ After a Guard Parry:
 
 | Button | Move |
 |---|---|
-| **X** | **Parry Rising.** It starts with a level of charge and is hard to stop. |
-| **X** again | **True Felyne Slash.** Protection's strongest attack: a corkscrew leap with two spinning hits and a slam, then a one-legged stumble. |
-| **A** | **Falling Slash.** |
-| **X + A** in Fury | **Wrath (slam)**, right away. |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | **Parry Rising.** It starts with a level of charge and is hard to stop. |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> again | **True Felyne Slash.** Protection's strongest attack: a corkscrew leap with two spinning hits and a slam, then a one-legged stumble. |
+| <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | **Falling Slash.** |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> in Fury | **Wrath (slam)**, right away. |
 
 <p align="center"><img src="../media/parry_rising_true_felyne_slash.gif" alt="Parry Rising and True Felyne Slash"></p>
 
-X while blocking, without a parry, is a Falling Slash too.
+<img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> while blocking, without a parry, is a Falling Slash too.
 
 ## In the air
 
-- **Tap X** for a quick slash.
-- **Hold X** to rise a bit and charge. If you land first, the slash comes out with the landing.
+- **Tap <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X">** for a quick slash.
+- **Hold <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X">** to rise a bit and charge. If you land first, the slash comes out with the landing.
 
 <p align="center"><img src="../media/aerial_slash.gif" alt="The air slash"></p>
 
@@ -65,13 +65,13 @@ X while blocking, without a parry, is a Falling Slash too.
 
 **Wrath** replaces Furr-ious Flurry and Furr-ious Finisher.
 
-- **Hold X + A** to whirl the weapon around you. It gets stronger with each turn, up to 3 levels. Walk and steer with the left stick.
+- **Hold <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A">** to whirl the weapon around you. It gets stronger with each turn, up to 3 levels. Walk and steer with the left stick.
 - **Let go** for the slam.
 - It comes out of most slashes, too.
 
 <p align="center"><img src="../media/wrath_whirl_wrath_slam.gif" alt="Wrath (whirl) and Wrath (slam)"></p>
 
-**Rage Charge Slash:** left stick + X out of a run, with the weapon sheathed.
+**Rage Charge Slash:** <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> + <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> out of a run, with the weapon sheathed.
 
 <p align="center"><img src="../media/rage_slash.gif" alt="Rage Charge Slash, from two sides"></p>
 
@@ -85,9 +85,9 @@ Stand around for a while and see what your Prowler gets up to.
 
 <p align="center"><img src="../media/fury_sprint.gif" alt="The run in Fury"></p>
 
-## A button
+## Digging things up
 
-Protection digs things up instead of throwing boomerangs. That has its own page: [One Paw Excavator](one-paw-excavator.md).
+<img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> digs things up instead of throwing boomerangs. That has its own page: [One Paw Excavator](one-paw-excavator.md).
 
 ## Damage
 
@@ -116,44 +116,44 @@ With both Protection Toggles on:
 
 | Input | What it does |
 |---|---|
-| Timed **R** | Guard Parry: block just as you get hit |
-| **X** | Parry Rising (after a Guard Parry) **(new)** |
-| 2nd **X** | True Felyne Slash (after Parry Rising) **(new)** |
-| **A** | Falling Slash (after a Guard Parry) **(new)** |
-| **X** | Falling Slash (while blocking) **(new)** |
-| **A** | One more try at the Guard Parry (while blocking) **(new)** |
-| Left stick | Shuffle and turn (while blocking) **(new)** |
-| **X** + **A** | Wrath (slam) (after a Guard Parry, in Fury) **(new)** |
+| Timed <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R"> | Guard Parry: block just as you get hit |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Parry Rising (after a Guard Parry) **(new)** |
+| 2nd <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | True Felyne Slash (after Parry Rising) **(new)** |
+| <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Falling Slash (after a Guard Parry) **(new)** |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Falling Slash (while blocking) **(new)** |
+| <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | One more try at the Guard Parry (while blocking) **(new)** |
+| <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> | Shuffle and turn (while blocking) **(new)** |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Wrath (slam) (after a Guard Parry, in Fury) **(new)** |
 | Support move | Taunt: makes the monster target you |
 
 ### Attacks
 
 | Input | What it does |
 |---|---|
-| Left stick + **X** | Forward Falling Slash (starts the combo) **(new)** |
-| **X** | Falling Slash (standing still, starts the combo) **(new)** |
-| 2nd **X** | Vortex Slash **(new)** |
-| 3rd **X** | Rising Slash **(new)** |
-| Hold **X** | Charge any slash, up to 3 levels **(new)** |
-| Left stick | Aim the slash while it winds up **(new)** |
-| Left stick + **X** | Running Falling Slash (weapon sheathed) **(new)** |
-| In the air **X** | Aerial slash, right away **(new)** |
-| In the air **X** | Hold it: rise and charge, slam on landing **(new)** |
-| **R** / Left stick + **B** | Block or roll any way out of a slash that hit **(new)** |
-| Minus | Kick, with the weapon out too **(new)** |
+| <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> + <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Forward Falling Slash (starts the combo) **(new)** |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Falling Slash (standing still, starts the combo) **(new)** |
+| 2nd <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Vortex Slash **(new)** |
+| 3rd <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Rising Slash **(new)** |
+| Hold <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Charge any slash, up to 3 levels **(new)** |
+| <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> | Aim the slash while it winds up **(new)** |
+| <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> + <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Running Falling Slash (weapon sheathed) **(new)** |
+| In the air <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Aerial slash, right away **(new)** |
+| In the air <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Hold it: rise and charge, slam on landing **(new)** |
+| <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R"> / <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> + <img src="../media/icons/btn_b.png" height="24" align="absmiddle" alt="B"> | Block or roll any way out of a slash that hit **(new)** |
+| <img src="../media/icons/btn_minus.png" height="24" align="absmiddle" alt="Minus"> | Kick, with the weapon out too **(new)** |
 
 ### One Paw Excavator
 
 | Input | What it does |
 |---|---|
-| **A** | Dig something up **(new)** |
-| Left stick | Walk around with it **(new)** |
-| **X** / **A** | Throw it **(new)** |
-| Hold **A** | Dig and charge the throw in one go; let go: throw **(new)** |
-| Hold **X** / **A** | Charge the throw: faster and stronger **(new)** |
-| Hold **A** + **R** | Aim the throw while charging **(new)** |
-| Left stick | Turn around while charging **(new)** |
-| **B** | Drop it and roll **(new)** |
+| <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Dig something up **(new)** |
+| <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> | Walk around with it **(new)** |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> / <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Throw it **(new)** |
+| Hold <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Dig and charge the throw in one go; let go: throw **(new)** |
+| Hold <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> / <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Charge the throw: faster and stronger **(new)** |
+| Hold <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> + <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R"> | Aim the throw while charging **(new)** |
+| <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> | Turn around while charging **(new)** |
+| <img src="../media/icons/btn_b.png" height="24" align="absmiddle" alt="B"> | Drop it and roll **(new)** |
 | Finds | Tusk, rock, pickaxe, bomb, bone, pebble and more |
 | Bomb | Goes off after 10 seconds: red and sparks = soon **(new)** |
 
@@ -161,13 +161,13 @@ With both Protection Toggles on:
 
 | Input | What it does |
 |---|---|
-| Hold **X** + **A** | Wrath (whirl): more power with each turn **(new)** |
-| Left stick | Walk and steer the whirl **(new)** |
+| Hold <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Wrath (whirl): more power with each turn **(new)** |
+| <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> | Walk and steer the whirl **(new)** |
 | Let go | Wrath (slam): ends the whirl **(new)** |
-| **X** + **A** | Wrath (whirl) out of most slashes, too **(new)** |
-| Timed **R**, **X**+**A** | Guard Parry straight into Wrath (slam) **(new)** |
-| Left stick + **X** | Rage Charge Slash (weapon sheathed) **(new)** |
-| Roll, Left stick | Dash with the weapon trailing behind **(new)** |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Wrath (whirl) out of most slashes, too **(new)** |
+| Timed <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R">, <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X">+<img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Guard Parry straight into Wrath (slam) **(new)** |
+| <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> + <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Rage Charge Slash (weapon sheathed) **(new)** |
+| Roll, <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> | Dash with the weapon trailing behind **(new)** |
 | Steam | The Fury meter: more = fuller, red = Fury **(new)** |
 
 ---

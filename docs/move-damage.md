@@ -10,7 +10,7 @@
 
 </details>
 
-# Move damage
+# <img src="../media/icons/up.png" height="44" align="absmiddle" alt="">Move damage
 
 **MV** is the percent of your attack a hit deals. The numbers are vanilla > now.
 
@@ -182,7 +182,7 @@ Both with Surge Slash off.
 
 | Move | MV |
 |---|---|
-| Adept Dive (X during the adept roll) | NEW: 23 x 3 |
+| Adept Dive (<img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> during the adept roll) | NEW: 23 x 3 |
 | Bombs | +1 power |
 
 ## Gathering

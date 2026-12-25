@@ -10,7 +10,7 @@
 
 </details>
 
-# Credits
+# <img src="../media/icons/happy.png" height="44" align="absmiddle" alt="">Credits
 
 **Made by BLUEGSLYR:** ideas, design, the moves performed on camera, reference footage and play-testing.
 

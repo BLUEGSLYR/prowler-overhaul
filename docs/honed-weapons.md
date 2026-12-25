@@ -10,7 +10,7 @@
 
 </details>
 
-# Honed weapons
+# <img src="../media/icons/sword.png" height="44" align="absmiddle" alt="">Honed weapons
 
 Event, collab and novelty Palico weapons, like the Wind Waker, the Blanka Fish and the Pokke Mop, have short lines that end before G Rank, so they fall behind. **59 of them** can be honed past the end of their line, with stats made for G Rank.
 
@@ -37,65 +37,65 @@ These are the stats at the last tier, XX. *Melee* and *boomerang* are attack / a
 
 | Weapon | First tier | Element | Sharpness | Melee | Boomerang | Defense |
 |---|---|---|---|---|---|---|
-| Alastor | X | Thunder | Purple | 205 / 20% / 38 | 205 / 10% / 30 | 20 |
-| Avaricious Hook J | X | Dragon | White | 230 / 0% / 46 | 208 / 0% / 15 | 20 |
+| Alastor | X | <img src="../media/icons/el_thunder.png" height="22" align="absmiddle" alt="">&nbsp;Thunder | Purple | 205 / 20% / 38 | 205 / 10% / 30 | 20 |
+| Avaricious Hook J | X | <img src="../media/icons/el_dragon.png" height="22" align="absmiddle" alt="">&nbsp;Dragon | White | 230 / 0% / 46 | 208 / 0% / 15 | 20 |
 | Barrel Basher X | XR | None | White | 230 / 0% | 208 / 0% | 30 |
 | Barrel Hammer | XX | None | White | 219 / 20% | 198 / 20% | 20 |
-| Bell Rod X | XR | Thunder | White | 208 / 0% / 40 | 230 / 0% / 40 | 20 |
-| Blanka Fish | X | Water | White | 230 / 0% / 38 | 208 / 0% / 15 | 25 |
+| Bell Rod X | XR | <img src="../media/icons/el_thunder.png" height="22" align="absmiddle" alt="">&nbsp;Thunder | White | 208 / 0% / 40 | 230 / 0% / 40 | 20 |
+| Blanka Fish | X | <img src="../media/icons/el_water.png" height="22" align="absmiddle" alt="">&nbsp;Water | White | 230 / 0% / 38 | 208 / 0% / 15 | 25 |
 | Blaster | X | None | White | 208 / 0% | 230 / 0% | 20 |
-| Booty Chalice J | X | Water | White | 219 / 0% / 23 | 219 / 0% / 13 | 35 |
-| Buccaneer Key J | X | Thunder | White | 219 / 0% / 27 | 219 / 0% / 11 | 20 |
+| Booty Chalice J | X | <img src="../media/icons/el_water.png" height="22" align="absmiddle" alt="">&nbsp;Water | White | 219 / 0% / 23 | 219 / 0% / 13 | 35 |
+| Buccaneer Key J | X | <img src="../media/icons/el_thunder.png" height="22" align="absmiddle" alt="">&nbsp;Thunder | White | 219 / 0% / 27 | 219 / 0% / 11 | 20 |
 | Bushwhacker X | XR | None | White | 230 / 0% | 208 / 0% | 20 |
 | Chun Bracelets | X | None | White | 219 / 0% | 219 / 0% | 20 |
-| Dark Meowgic Staff | X | Ice | White | 205 / 5% / 46 | 227 / 5% / 49 | 20 |
-| DeathStench Scythe X | XR | Sleep | White | 224 / 10% / 36 | 203 / 10% / 18 | 20 |
-| Deluxe BBQ | XR | Blast | White | 234 / 5% / 24 | 212 / -10% / 12 | 20 |
-| Dragon Forevertones | XX | Water | White | 205 / 5% / 60 | 227 / 5% / 60 | 20 |
-| Edel Rod X | XR | Blast | White | 224 / -25% / 53 | 248 / -25% / 60 | 20 |
+| Dark Meowgic Staff | X | <img src="../media/icons/el_ice.png" height="22" align="absmiddle" alt="">&nbsp;Ice | White | 205 / 5% / 46 | 227 / 5% / 49 | 20 |
+| DeathStench Scythe X | XR | <img src="../media/icons/el_sleep.png" height="22" align="absmiddle" alt="">&nbsp;Sleep | White | 224 / 10% / 36 | 203 / 10% / 18 | 20 |
+| Deluxe BBQ | XR | <img src="../media/icons/el_blast.png" height="22" align="absmiddle" alt="">&nbsp;Blast | White | 234 / 5% / 24 | 212 / -10% / 12 | 20 |
+| Dragon Forevertones | XX | <img src="../media/icons/el_water.png" height="22" align="absmiddle" alt="">&nbsp;Water | White | 205 / 5% / 60 | 227 / 5% / 60 | 20 |
+| Edel Rod X | XR | <img src="../media/icons/el_blast.png" height="22" align="absmiddle" alt="">&nbsp;Blast | White | 224 / -25% / 53 | 248 / -25% / 60 | 20 |
 | Fan Megaphone | X | None | White | 208 / 0% | 230 / 0% | 20 |
-| Finder's Loupe | XR | Fire | White | 239 / -15% / 60 | 216 / -15% / 42 | 25 |
+| Finder's Loupe | XR | <img src="../media/icons/el_fire.png" height="22" align="absmiddle" alt="">&nbsp;Fire | White | 239 / -15% / 60 | 216 / -15% / 42 | 25 |
 | Fine Catspaw Staff | XR | None | Purple | 196 / 40% | 196 / 40% | 20 |
 | Fish Stick X | XR | None | White | 230 / 0% | 230 / 0% | 20 |
 | Gourmet Cheese X | XR | None | White | 208 / 0% | 230 / 0% | 36 |
 | Grandpaw Danger | X | None | White | 227 / -15% | 227 / -15% | 20 |
 | Hunting Knife X | XR | None | White | 230 / 5% | 230 / 5% | 20 |
-| Invincible Hammer | X | Fire | White | 230 / 0% / 19 | 208 / 0% / 10 | 25 |
-| King Scope J | X | Fire | White | 205 / 10% / 19 | 227 / 10% / 27 | 20 |
-| Kokoto Beer X | XR | Sleep | White | 224 / -10% / 38 | 224 / -10% / 28 | 20 |
+| Invincible Hammer | X | <img src="../media/icons/el_fire.png" height="22" align="absmiddle" alt="">&nbsp;Fire | White | 230 / 0% / 19 | 208 / 0% / 10 | 25 |
+| King Scope J | X | <img src="../media/icons/el_fire.png" height="22" align="absmiddle" alt="">&nbsp;Fire | White | 205 / 10% / 19 | 227 / 10% / 27 | 20 |
+| Kokoto Beer X | XR | <img src="../media/icons/el_sleep.png" height="22" align="absmiddle" alt="">&nbsp;Sleep | White | 224 / -10% / 38 | 224 / -10% / 28 | 20 |
 | Korok Branch | XR | None | White | 235 / 0% | 235 / 0% | 55 |
-| Marauder Warhammer | XR | Ice | White | 230 / 0% / 40 | 208 / 0% / 18 | 20 |
-| Melodic Baton | X | Ice | White | 216 / 5% / 23 | 216 / 5% / 23 | 20 |
+| Marauder Warhammer | XR | <img src="../media/icons/el_ice.png" height="22" align="absmiddle" alt="">&nbsp;Ice | White | 230 / 0% / 40 | 208 / 0% / 18 | 20 |
+| Melodic Baton | X | <img src="../media/icons/el_ice.png" height="22" align="absmiddle" alt="">&nbsp;Ice | White | 216 / 5% / 23 | 216 / 5% / 23 | 20 |
 | Meowsketeer Espada | XX | None | White | 217 / 10% | 217 / 10% | 20 |
-| Miaownifique | XR | Poison | White | 230 / 0% / 60 | 208 / 0% / 11 | 20 |
-| Midousuji Bike | X | Poison | White | 213 / -10% / 11 | 235 / -10% / 34 | 20 |
-| Minder's Binder | X | Dragon | White | 210 / -5% / 19 | 232 / -5% / 23 | 20 |
+| Miaownifique | XR | <img src="../media/icons/el_poison.png" height="22" align="absmiddle" alt="">&nbsp;Poison | White | 230 / 0% / 60 | 208 / 0% / 11 | 20 |
+| Midousuji Bike | X | <img src="../media/icons/el_poison.png" height="22" align="absmiddle" alt="">&nbsp;Poison | White | 213 / -10% / 11 | 235 / -10% / 34 | 20 |
+| Minder's Binder | X | <img src="../media/icons/el_dragon.png" height="22" align="absmiddle" alt="">&nbsp;Dragon | White | 210 / -5% / 19 | 232 / -5% / 23 | 20 |
 | Moofah Cotton X | XR | None | White | 213 / -10% | 235 / -10% | 20 |
-| Mosgharl Broom X | XR | Fire | White | 213 / -10% / 32 | 235 / -10% / 32 | 20 |
-| Mycetic Rod | XR | Paralysis | White | 227 / -15% / 38 | 227 / -15% / 26 | 20 |
-| Nibel Blammer XR | XX | Water | White | 177 / 0% / 26 | 196 / 0% / 42 | 10 |
-| Objection! Panel | XR | Thunder | White | 213 / 10% / 60 | 213 / 10% / 60 | 40 |
+| Mosgharl Broom X | XR | <img src="../media/icons/el_fire.png" height="22" align="absmiddle" alt="">&nbsp;Fire | White | 213 / -10% / 32 | 235 / -10% / 32 | 20 |
+| Mycetic Rod | XR | <img src="../media/icons/el_paralysis.png" height="22" align="absmiddle" alt="">&nbsp;Paralysis | White | 227 / -15% / 38 | 227 / -15% / 26 | 20 |
+| Nibel Blammer XR | XX | <img src="../media/icons/el_water.png" height="22" align="absmiddle" alt="">&nbsp;Water | White | 177 / 0% / 26 | 196 / 0% / 42 | 10 |
+| Objection! Panel | XR | <img src="../media/icons/el_thunder.png" height="22" align="absmiddle" alt="">&nbsp;Thunder | White | 213 / 10% / 60 | 213 / 10% / 60 | 40 |
 | Pokke Mop X | XR | None | White | 230 / 0% | 230 / 0% | 20 |
-| Pro Dirty Blade | XR | Water | White | 219 / 0% / 59 | 219 / 0% / 49 | 20 |
+| Pro Dirty Blade | XR | <img src="../media/icons/el_water.png" height="22" align="absmiddle" alt="">&nbsp;Water | White | 219 / 0% / 59 | 219 / 0% / 49 | 20 |
 | Purrlissimo | XR | None | White | 241 / 0% | 241 / 0% | 20 |
 | Quest Book X | XR | None | White | 240 / -10% | 217 / -10% | 20 |
-| Real Catetsu Blade | XR | Ice | White | 213 / 10% / 32 | 213 / 10% / 21 | 20 |
+| Real Catetsu Blade | XR | <img src="../media/icons/el_ice.png" height="22" align="absmiddle" alt="">&nbsp;Ice | White | 213 / 10% / 32 | 213 / 10% / 21 | 20 |
 | Rushing Hammer | X | None | White | 205 / 10% | 227 / 0% | 20 |
 | Sacred Titan Dance | XR | None | White | 240 / -10% | 217 / -15% | 20 |
-| Sentry's Pickaxe | X | Thunder | White | 230 / 0% / 23 | 208 / 0% / 10 | 30 |
+| Sentry's Pickaxe | X | <img src="../media/icons/el_thunder.png" height="22" align="absmiddle" alt="">&nbsp;Thunder | White | 230 / 0% / 23 | 208 / 0% / 10 | 30 |
 | Smorgasbord | XR | None | White | 208 / 0% | 230 / 0% | 30 |
-| Snoozy Moofy Plush | XR | Sleep | White | 219 / 0% / 42 | 219 / 0% / 23 | 20 |
+| Snoozy Moofy Plush | XR | <img src="../media/icons/el_sleep.png" height="22" align="absmiddle" alt="">&nbsp;Sleep | White | 219 / 0% / 42 | 219 / 0% / 23 | 20 |
 | Spirits Pickaxe | XX | None | White | 206 / 30% | 206 / 20% | 20 |
 | Sword of Purrity | X | None | White | 213 / 10% | 213 / 10% | 20 |
-| Tenderpaw Clog | X | Fire | White | 242 / -20% / 23 | 219 / -20% / 13 | 40 |
+| Tenderpaw Clog | X | <img src="../media/icons/el_fire.png" height="22" align="absmiddle" alt="">&nbsp;Fire | White | 242 / -20% / 23 | 219 / -20% / 13 | 40 |
 | Tightly-rolled Paper | X | None | White | 230 / 0% | 208 / 0% | 25 |
-| True Fairy Tail Blade | X | Fire | White | 227 / 5% / 28 | 205 / 5% / 11 | 20 |
+| True Fairy Tail Blade | X | <img src="../media/icons/el_fire.png" height="22" align="absmiddle" alt="">&nbsp;Fire | White | 227 / 5% / 28 | 205 / 5% / 11 | 20 |
 | True Yukumo Bokken | XR | None | White | 230 / 5% | 230 / 5% | 20 |
-| Venombee Bat X | XR | Poison | White | 213 / -10% / 19 | 235 / -10% / 38 | 20 |
+| Venombee Bat X | XR | <img src="../media/icons/el_poison.png" height="22" align="absmiddle" alt="">&nbsp;Poison | White | 213 / -10% / 19 | 235 / -10% / 38 | 20 |
 | Wind Waker | X | None | White | 216 / 5% | 216 / 5% | 20 |
 | Wood Chopper X | XR | None | White | 248 / -15% | 224 / -15% | 20 |
 | Yukumo Fan X | XR | None | White | 208 / 0% | 230 / 0% | 20 |
-| Zombie-kun Stomach | X | Poison | White | 213 / -10% / 11 | 235 / -10% / 23 | 20 |
+| Zombie-kun Stomach | X | <img src="../media/icons/el_poison.png" height="22" align="absmiddle" alt="">&nbsp;Poison | White | 213 / -10% / 11 | 235 / -10% / 23 | 20 |
 
 ## What each tier costs
 
