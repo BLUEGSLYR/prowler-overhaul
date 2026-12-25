@@ -14,7 +14,7 @@
 
 ## What you need
 
-- **MHGU 1.4.0** on an up-to-date [MHGURecomp](https://github.com/morerokk/MHGURecomp/releases). The mod was made on 0.23.2.
+- **MHGU 1.4.0** on an up-to-date [MHGURecomp](https://github.com/morerokk/MHGURecomp/releases). Alpha 0.0.9 was tested on 0.24.1.
 - **Forge 2.0.0**, which current versions of the recomp have built in. On an older recomp the mod doesn't load.
 - **[Purple-lib](https://gamebanana.com/mods/740376), highly recommended.** It adds the [Prowler Rework page](settings.md) to Mod Options. Without it you don't get the in-game guide, the settings or the bug report button. Everything else works.
 
