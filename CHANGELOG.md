@@ -11,7 +11,7 @@ Honed weapons clashed with mods that add Palico weapons of their own, like Defin
 
 ### Easier to read
 
-Buttons and bias icons on these pages show in their own colors now. Thanks to Rith for pointing it out!
+Buttons and bias icons in the in-game guide and changelog show in their own colors now. Thanks to Rith for pointing it out!
 
 ## Alpha 0.0.8
 
