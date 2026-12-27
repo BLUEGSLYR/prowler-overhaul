@@ -19,9 +19,8 @@ Ideas and plans, nothing here is final. No dates, and the order can change. What
 - **Fighting:** a new moveset in an "anime" style, lighter and quicker than Protection's.
 - **Bombing:** the rest of its moveset, with a finisher on A. Only its adept roll has changed so far.
 - **Beast:** the finisher adds time to Beast Form, each level adds more damage, and level 3 unlocks a new move.
-- **Protection:** more KO damage, and guard points on some attacks.
-- **Healing:** plays more like a Hunting Horn, with less damage and stronger buffs for the team.
-- **Assisting:** an Alchemy Barrel that charges as you fight and gives you a free one-use move.
+- **Protection:** Surge Slash fills the Support Gauge faster, most of all when charged.
+- **Healing:** the strongest horns of any bias, and boomerang hits fill the Support Gauge faster.
 - **Toggles for every changed moveset** that sync between players online.
 
 ## Fury
@@ -34,7 +33,8 @@ Ideas and plans, nothing here is final. No dates, and the order can change. What
 
 - **Hunter skills for Prowlers**, like Piercing Attack Up, Element and Status Crit, Chain Crit, Bludgeoner, Reverse Critical, Quick Draw and Focus.
 - **The 18 Deviant skills.** You unlock each with that Deviant's G1 ticket and equip one at a time.
-- Faster evades, better horns, and building Fury by attacking.
+- A new skill that builds Fury as you attack.
+- Faster evades and better horns.
 - World's Strongest as strong as it was in Generations.
 - A balance pass on the skills that are already there.
 
