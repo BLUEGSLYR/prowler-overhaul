@@ -22,8 +22,10 @@ Prowler Overhaul makes playing as a Prowler a full way to play MHGU, from Low Ra
 |---|---|
 | <img src="media/icons/protection.png" height="28" align="absmiddle" alt="">**[Protection](docs/protection.md)** | A whole new moveset: slow, heavy swings you can charge, a parry with its own follow-ups, and a whirl for Fury. |
 | <img src="media/icons/pickaxe.png" height="28" align="absmiddle" alt="">**[One&nbsp;Paw&nbsp;Excavator](docs/one-paw-excavator.md)** | Dig up a tusk, a rock, a bomb or even pants, carry it around and throw it. |
-| <img src="media/icons/bombing.png" height="28" align="absmiddle" alt="">**[Bombing](docs/bombing.md)** | A faster, tighter adept roll, and the Adept Dive, a new attack out of it. |
-| <img src="media/icons/angry.png" height="28" align="absmiddle" alt="">**[Fury](docs/fury.md)** | Steam shows the hidden meter, for every bias. |
+| <img src="media/icons/bombing.png" height="28" align="absmiddle" alt="">**[Bombing](docs/bombing.md)** | Dodge onto a rolling bomb, then kick it, ride its blast or dunk it on the monster. |
+| <img src="media/icons/beast.png" height="28" align="absmiddle" alt="">**[Beast](docs/beast.md)** | It fights like an animal now, with a counter and a bite in Beast Form. |
+| <img src="media/icons/angry.png" height="28" align="absmiddle" alt="">**[Fury](docs/fury.md)** | Steam shows the hidden meter, and how fast it fills depends on how you fight. |
+| <img src="media/icons/healing.png" height="28" align="absmiddle" alt="">**[Support&nbsp;Gauge](docs/support-gauge.md)** | Every bias fills it in its own way, and Healing plays the strongest horns. |
 | <img src="media/icons/felyne.png" height="28" align="absmiddle" alt="">**[Skill&nbsp;slots](docs/skill-slots.md)** | Up to 12 skills, and twice the lesson slots. |
 | <img src="media/icons/book.png" height="28" align="absmiddle" alt="">**[Mastery](docs/mastery.md)** | Teach a Palico any skill or support move, DLC skills included. |
 | <img src="media/icons/hammer.png" height="28" align="absmiddle" alt="">**[Upgrade&nbsp;Equipment](docs/upgrade-equipment.md)** | Turn a piece you own into the next one on its line. |
@@ -38,6 +40,8 @@ Prowler Overhaul makes playing as a Prowler a full way to play MHGU, from Low Ra
 | ![Surge Slash combo](media/x_surge_slash_combo.gif) | ![Parry Rising and True Felyne Slash](media/parry_rising_true_felyne_slash.gif) |
 | **Wrath** | **One Paw Excavator** |
 | ![Wrath](media/wrath_whirl_wrath_slam.gif) | ![One Paw Excavator](media/one_paw_excavator_demonstration.gif) |
+| **Bombing's bomb ride** | **Beast's new moveset** |
+| ![Bombing's bomb ride](media/bomb_ride_dunk.gif) | ![Beast's new moveset](media/beast_combo.gif) |
 
 More clips are on each move's page in the [wiki](docs/README.md).
 

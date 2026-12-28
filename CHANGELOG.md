@@ -1,5 +1,86 @@
 # Changelog
 
+## Alpha 0.0.10
+
+### Beast, gone wild
+
+Beast has a whole new set of animations! It fights like an animal now: pouncing, spinning and rolling, with the weapon over its shoulder.
+
+- Same buttons, same damage, new look.
+- Walking off ledges, getting hit, items and support moves still look like before. Beast Form keeps its own moves.
+
+### Beast Form
+
+- Each Beast level adds 5% damage.
+- A Claw-some Finisher that hits adds 10 seconds.
+- At level 3, a hit that meets the start of the backflip does nothing, and you answer with 8 slashes.
+- X during them: Claw-some Finisher. In Fury, a big bite first.
+
+### Bombing, on a bomb
+
+Dodge a hit just in time, and your Prowler jumps onto a rolling bomb. Steer it, then:
+
+- A: Shot-put. Kicks the bomb away.
+- X: Cat bullet. Blows it up and fires you ahead, weapon first. It takes the Adept Dive's place.
+- X + A in Fury: Bomb Dunk. Slams it down on the monster, even a flying one.
+- B: hop off.
+The Furr-ious Finisher ends with a big barrel bomb now.
+
+### Fury
+
+- Fighting fills a bit slower, but never drains.
+- Everyone else fills x1.5 as fast, but drains if you stay out of the fight for 30 seconds.
+- Each Flurry swing that hits makes your next Furr-ious Finisher 5% stronger, up to 50%.
+
+### Protection
+
+- Nothing can hit you for a moment after a Guard Parry.
+- Parry Rising is one huge swing now, and it comes out faster.
+- Wrath starts out of a run or a dash, too.
+- Hold R to aim while you carry something you dug up.
+- Turning works while you charge a throw.
+- Fixed: Mini Barrel Bombay and Dung Bombay dug something up instead of being thrown.
+
+### Support Gauge
+
+Every bias has its own numbers now, and none is lower than in vanilla:
+
+- fill it best up close.
+- do it both ways.
+- fill it with boomerangs.
+Surge Slash gives more, most of all charged. The details are under Support Gauge.
+
+### Healing's horns
+
+Healing plays the strongest horns of all: more healing, a bigger Attack and Defense boost, and x1.5 from the Cheer Horn.
+
+### Attack, defense, bombs
+
+- Attack and defense from your level follow your bias: melee up close, ranged with boomerangs, balanced both.
+- More moves have new MVs: side swing, cat wheel, throws, Flurry, Finisher and Barrel Bombays.
+- Bombs get more out of your attack, and Bombing's most of all.
+All of it is in MV Changes.
+
+### Mastery and gear
+
+- Mastery costs are fairer. Simple lessons no longer ask for G Rank materials.
+- Fixed: a running Mastery training was lost when another character of yours saved.
+- With MHXX Event Restoration installed, its event weapons and armor can be upgraded, and 8 of those weapons can be honed.
+
+### Playing with other mods
+
+Big expansions are coming, so the mod checks at the start if two mods use the same place for Palico weapons, armor, skills or support moves.
+
+If they do, a message tells you what to do, and your honed weapons are kept safe.
+
+### Your pick
+
+New on the Prowler Rework page: Bombing Toggles and Beast Toggles. They bring the original moves back, one by one.
+
+### Playing online
+
+None of the new moves and numbers have been tested online. Play with people on the same version, and tell us what you both see.
+
 ## Alpha 0.0.9
 
 ### Honed weapons
