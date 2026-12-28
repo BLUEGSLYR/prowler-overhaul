@@ -68,7 +68,7 @@ All of it is in MV Changes.
 
 - Mastery costs are fairer. Simple lessons no longer ask for G Rank materials.
 - Fixed: a running Mastery training was lost when another character of yours saved.
-- With MHXX Event Restoration installed, its event weapons and armor can be upgraded, and 8 of those weapons can be honed.
+- Compatible with MHXX Event Restoration by Bubblyx86. The event weapons and armor from their mod can be upgraded now, and 8 of the weapons can be honed.
 
 ### Playing with other mods
 

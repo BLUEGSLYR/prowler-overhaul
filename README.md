@@ -57,6 +57,7 @@ You need MHGU 1.4.0 on an up-to-date [MHGURecomp](https://github.com/morerokk/MH
 ## Works with
 
 - **[GU Rebalanced](https://github.com/Potobc/MHGU-Rebalanced-mod).** Use them together or on their own. Load Prowler Overhaul after it.
+- **[MHXX Event Restoration](https://github.com/Bubblyx86/MHXX-events-on-MHGU-Recomp)** by Bubblyx86. The event weapons and armor from their mod can be upgraded, and 8 of the weapons can be honed.
 - **Any game language.** The mod's own texts are in English.
 - **Online**, with people on the same version. Read [Playing online](docs/online.md) first.
 
