@@ -52,6 +52,8 @@ After a Guard Parry:
 
 <p align="center"><img src="../media/parry_rising_true_felyne_slash.gif" alt="Parry Rising and True Felyne Slash"></p>
 
+*This clip still shows the older Parry Rising. It's one swing now.*
+
 <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> while blocking, without a parry, is a Falling Slash too.
 
 ## In the air

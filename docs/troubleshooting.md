@@ -50,6 +50,7 @@ You can't press the bug report button there, but `log.txt` in the game folder st
 ## Known issues
 
 - Not tested together with Definitive Edition yet.
+- Beast still looks like before when it walks off ledges, gets hit, or uses items and support moves.
 - The guild card's Palico page still shows an 8-pip meter.
 - Skills 9 to 12 also work when that Palico is a hunting buddy.
 - The mod's texts are in English in every game language.

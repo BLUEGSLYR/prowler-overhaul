@@ -25,7 +25,7 @@ Dodge a hit just in time with <img src="../media/icons/btn_b.png" height="24" al
 | <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | **Shot-put.** Kicks the bomb away. It goes off on the first thing it hits. | 1 + 15 |
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | **Cat bullet.** Blows the bomb up and fires you ahead, weapon first. It takes the Adept Dive's place. | 23 for each hit, up to 3 hits, and 15 for the bomb |
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> in Fury | **Bomb Dunk.** Bounces the bomb up and slams it down on the monster, even a flying one. The blast throws you far back. | 25 |
-| <img src="../media/icons/btn_b.png" height="24" align="absmiddle" alt="B"> | Hop off. The bomb rolls on and goes off. | |
+| <img src="../media/icons/btn_b.png" height="24" align="absmiddle" alt="B"> | Hop off. The bomb rolls on and goes off. | 15 |
 
 Running into a monster on the bomb deals 10.
 
