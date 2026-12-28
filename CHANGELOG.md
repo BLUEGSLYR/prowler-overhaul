@@ -24,6 +24,7 @@ Dodge a hit just in time, and your Prowler jumps onto a rolling bomb. Steer it, 
 - X: Cat bullet. Blows it up and fires you ahead, weapon first. It takes the Adept Dive's place.
 - X + A in Fury: Bomb Dunk. Slams it down on the monster, even a flying one.
 - B: hop off.
+
 The Furr-ious Finisher ends with a big barrel bomb now.
 
 ### Fury
@@ -45,9 +46,10 @@ The Furr-ious Finisher ends with a big barrel bomb now.
 
 Every bias has its own numbers now, and none is lower than in vanilla:
 
-- fill it best up close.
-- do it both ways.
-- fill it with boomerangs.
+- Protection, Fighting and Beast fill it best up close.
+- Charisma, Bombing and Assist do it both ways.
+- Healing and Gathering fill it with boomerangs.
+
 Surge Slash gives more, most of all charged. The details are under Support Gauge.
 
 ### Healing's horns
@@ -59,6 +61,7 @@ Healing plays the strongest horns of all: more healing, a bigger Attack and Defe
 - Attack and defense from your level follow your bias: melee up close, ranged with boomerangs, balanced both.
 - More moves have new MVs: side swing, cat wheel, throws, Flurry, Finisher and Barrel Bombays.
 - Bombs get more out of your attack, and Bombing's most of all.
+
 All of it is in MV Changes.
 
 ### Mastery and gear
@@ -292,9 +295,9 @@ Palico weapons have new stats from Low Rank to G4, so more of them are worth usi
 
 Every hit of the combo is now at least as strong as the one before it.
 
-- Spinning 14 > 19, Overhead 16 > 19, Rising 18 > 20.
-- Side 12 > 18, Spinning 14 > 18, Overhead 16 > 18, Rising 18 > 19.
-- Spinning 14 > 18, Overhead 16 > 18.
+- Fighting, Protection and Beast: Spinning 14 > 19, Overhead 16 > 19, Rising 18 > 20.
+- Charisma, Bombing and Assist: Side 12 > 18, Spinning 14 > 18, Overhead 16 > 18, Rising 18 > 19.
+- Healing and Gathering: Spinning 14 > 18, Overhead 16 > 18.
 
 ### Move damage: melee biases
 
@@ -344,13 +347,14 @@ Our first moveset edit! The roll after Bombing's adept dodge is better:
 
 ### Adept Dive (new move)
 
-Press X during the adept roll.
+Bombing: Press X during the adept roll.
 
 - Aims where you hold Left stick.
 - Flies further and higher than the Diving Thrust.
 - Hits up to 3 times, MV 23 each.
 - Flinches and knockbacks don't stop it, but you still take the damage.
 - No mounting damage.
+
 The original Diving Thrust (A, then X) didn't get these changes.
 
 ### In-game guide
@@ -416,6 +420,7 @@ If you changed a Palico while the mod was off, it's sorted out the next time you
 - The save's version of the Palico is kept.
 - Lesson slots 3 and 4 come back, and anything learned twice is emptied.
 - Skills 9-12 are unequipped if they could clash.
+
 A notice tells you which Palico lost something.
 
 ### Mastery
