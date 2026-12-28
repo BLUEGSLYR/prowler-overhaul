@@ -35,7 +35,7 @@ Prowler Overhaul makes playing as a Prowler a full way to play MHGU, from Low Ra
 
 ## A quick look
 
-| Surge Slash combo | Parry Rising and True Felyne Slash |
+| Surge Slash combo | Parry Rising (older version) and True Felyne Slash |
 |---|---|
 | ![Surge Slash combo](media/x_surge_slash_combo.gif) | ![Parry Rising and True Felyne Slash](media/parry_rising_true_felyne_slash.gif) |
 | **Wrath** | **One Paw Excavator** |
