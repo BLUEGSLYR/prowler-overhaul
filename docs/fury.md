@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** [Installation](installation.md) · [Settings](settings.md) · [Controls](controls.md)
-- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · **Fury** · [Move damage](move-damage.md)
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · **Fury** · [Support Gauge](support-gauge.md) · [Move damage](move-damage.md)
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
 
@@ -34,27 +34,35 @@ It works for every bias. You can turn it off under **Mod Options > Prowler Rewor
 
 ## Fighting: earned by fighting
 
-In vanilla, Fighting mostly fills its meter by waiting. Now it builds up by getting into the fight.
+In vanilla, Fighting mostly fills its meter by waiting. Now it builds up by getting into the fight, and it never drains.
 
 | | Vanilla | Now |
 |---|---|---|
-| Getting hit | Almost nothing | About a quarter of the meter |
-| Blocking | A sixth of the meter | More than that |
-| A large monster near you is enraged | No bonus | Both count x1.5 |
+| Getting hit | Almost nothing | About a fifth of the meter |
+| Getting hit while a large monster near you is enraged | No bonus | x1.5 |
 | Filling up by itself | Everywhere | Only on quests |
 
-Anger Prone still helps, but doesn't multiply these bonuses.
+Blocking doesn't fill it. Anger Prone still helps, but doesn't multiply these bonuses.
 
-Want vanilla Fury back? **Mod Options > Prowler Rework > Fury > Fury Changes**. It isn't recommended: a full meter takes about 10 minutes there, and fighting barely fills it.
+## Every other bias
 
-## What the other biases get
+The meter fills **x1.5 as fast** as in vanilla. Stay in the fight, though: after 30 seconds without hitting, getting hit or using a support move near the monster, it slowly drains. A full meter stays full.
+
+## Furr-ious Finisher
+
+Each Furr-ious Flurry swing that hits makes your next Furr-ious Finisher **5% stronger**, up to 50% after 10 swings. Misses don't count. It starts over after a Finisher, or when Fury runs out.
+
+## Fury moves by bias
 
 - **Protection:** Wrath replaces Furr-ious Flurry and Finisher, a Guard Parry leads straight into the slam, and there's a Rage Charge Slash out of a run. See [Protection](protection.md#in-fury).
-- **Bombing:** the Furr-ious Finisher comes out of the adept roll sooner.
+- **Bombing:** the [Bomb Dunk](bombing.md#riding-the-bomb), and a finisher that ends with a big barrel bomb.
+- **Beast:** the [bite](beast.md#backflip-counter), and a stronger Beast Cat Wheel, 4 > 7 for each hit.
 - **Fighting:** the Vaulting Cat Wheel hits harder, 5 > 7 for each hit.
-- **Beast:** the Beast Cat Wheel hits harder, 4 > 7 for each hit.
-- **Everyone else** keeps the vanilla meter: a slow fill, and a bit from blocking and getting hit.
+
+## Want vanilla Fury back?
+
+**Mod Options > Prowler Rework > Fury > Fury Changes** brings the old meter and Finisher back for every bias. It isn't recommended: for Fighting, a full meter takes about 10 minutes there, and fighting barely fills it.
 
 ---
 
-[← Bombing](bombing.md) · [Wiki](README.md) · [Move damage →](move-damage.md)
+[← Beast](beast.md) · [Wiki](README.md) · [Support Gauge →](support-gauge.md)

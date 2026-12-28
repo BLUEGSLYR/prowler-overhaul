@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** [Installation](installation.md) · [Settings](settings.md) · [Controls](controls.md)
-- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · **Bombing** · [Fury](fury.md) · [Move damage](move-damage.md)
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · **Bombing** · [Beast](beast.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [Move damage](move-damage.md)
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
 
@@ -12,41 +12,51 @@
 
 # <img src="../media/icons/bombing.png" height="44" align="absmiddle" alt="">Bombing
 
-> [!NOTE]
-> Bombing's moveset is a work in progress. So far, only the adept roll has changed. More is coming.
+Bombing fights from the top of its own bomb now. It starts with a dodge.
 
-## The adept roll
+Like the old moves better? You can turn the adept roll and the finisher off separately, see [Bombing Toggles](settings.md#bombing-toggles).
 
-Dodge just in time with <img src="../media/icons/btn_b.png" height="24" align="absmiddle" alt="B"> and Bombing does an Adept Dodge: a bomb, followed by a roll. That roll is better now.
+## Riding the bomb
 
-| | Vanilla | Now |
+Dodge a hit just in time with <img src="../media/icons/btn_b.png" height="24" align="absmiddle" alt="B">, and your Prowler jumps onto a rolling bomb. Steer it with the <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick">, then:
+
+| Button | Move | MV |
 |---|---|---|
-| Speed | 14 | 16 |
-| Turning | 6 | 8 |
-| Can be cancelled after | 30 frames | 10 frames |
-| Block out of it with <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R"> | No | Yes |
-| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> during the roll | Lunging Swing | **Adept Dive** |
+| <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | **Shot-put.** Kicks the bomb away. It goes off on the first thing it hits. | 1 + 15 |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | **Cat bullet.** Blows the bomb up and fires you ahead, weapon first. It takes the Adept Dive's place. | 23 for each hit, up to 3 hits, and 15 for the bomb |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> in Fury | **Bomb Dunk.** Bounces the bomb up and slams it down on the monster, even a flying one. The blast throws you far back. | 25 |
+| <img src="../media/icons/btn_b.png" height="24" align="absmiddle" alt="B"> | Hop off. The bomb rolls on and goes off. | |
 
-In Fury, <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> goes from the roll straight into the Furr-ious Finisher, and it comes out sooner than before.
+Running into a monster on the bomb deals 10.
 
-## Adept Dive
+<p align="center"><img src="../media/bomb_ride_dunk.gif" alt="Dodge, ride the bomb, dunk it"></p>
 
-A new move: press <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> during the roll. It aims where you hold the left stick.
+<p align="center"><img src="../media/shot_put.gif" alt="Shot-put"></p>
 
-| | Diving Thrust (<img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A">, then <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X">) | Adept Dive |
-|---|---|---|
-| MV | 20 | 23 for each hit, up to 3 hits |
-| Distance and height | | Further and higher |
-| Flinches and knockbacks | Stop it | Don't stop it. You still take the damage |
-| Mounting damage | Yes | No |
+**How safe is it?**
+- Riding, and jumping for the dunk: you don't flinch, but hits still hurt.
+- Cat bullet: the same while you fly. If you miss, that ends with the attack.
+- The slam, and flying back from its blast: nothing can hit you.
+- Dropping after a dunk that met nothing: you can be hit as usual.
 
-The original Diving Thrust is unchanged.
+## Furr-ious Finisher
+
+It ends by throwing a big barrel bomb instead of the last slam, MV 13, up to 19 with the [Flurry bonus](fury.md#furr-ious-finisher). The blast knocks you back a bit.
+
+## Diving Thrust
+
+The original Diving Thrust (<img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A">, then <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X">) is unchanged.
 
 ## Bombs
 
-Bombs and the Barrel Bombay support moves get **+1 power** for Bombing. Charisma and Assisting get that bonus, too.
+- Bombs get twice as much out of your attack, for every bias, and Bombing's bias bonus went from x1.2 to x2.
+- Bombs and the Barrel Bombay support moves get **+1 power** for Bombing. Charisma and Assisting get that bonus, too.
+
+All numbers are under [Move damage](move-damage.md).
 
 ## All controls
+
+With both Bombing Toggles on:
 
 ### Bias Moves
 
@@ -99,4 +109,4 @@ Bombs and the Barrel Bombay support moves get **+1 power** for Bombing. Charisma
 
 ---
 
-[← One Paw Excavator](one-paw-excavator.md) · [Wiki](README.md) · [Fury →](fury.md)
+[← One Paw Excavator](one-paw-excavator.md) · [Wiki](README.md) · [Beast →](beast.md)

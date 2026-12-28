@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** [Installation](installation.md) · [Settings](settings.md) · [Controls](controls.md)
-- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Fury](fury.md) · [Move damage](move-damage.md)
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [Move damage](move-damage.md)
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · **Upgrade Equipment** · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
 
@@ -18,6 +18,7 @@ A new option at the Palico Smithy. It turns a weapon, head or body piece you own
 
 - It costs **60% of the materials** of forging that piece.
 - It upgrades the copy you pick, so your box doesn't fill up with old gear.
+- With [MHXX Event Restoration](https://github.com/Bubblyx86/MHXX-events-on-MHGU-Recomp) installed, its event weapons and armor can be upgraded, too.
 - Gear is only locked behind its materials, never behind which quests you've cleared.
 
 ## Crowns

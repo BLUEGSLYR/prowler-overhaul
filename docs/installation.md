@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** **Installation** · [Settings](settings.md) · [Controls](controls.md)
-- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Fury](fury.md) · [Move damage](move-damage.md)
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [Move damage](move-damage.md)
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
 
@@ -14,7 +14,7 @@
 
 ## What you need
 
-- **MHGU 1.4.0** on an up-to-date [MHGURecomp](https://github.com/morerokk/MHGURecomp/releases). Alpha 0.0.9 was tested on 0.24.1.
+- **MHGU 1.4.0** on an up-to-date [MHGURecomp](https://github.com/morerokk/MHGURecomp/releases). Alpha 0.0.10 was tested on 0.24.1.
 - **Forge 2.0.0**, which current versions of the recomp have built in. On an older recomp the mod doesn't load.
 - **[Purple-lib](https://gamebanana.com/mods/740376), highly recommended.** It adds the [Prowler Rework page](settings.md) to Mod Options. Without it you don't get the in-game guide, the settings or the bug report button. Everything else works.
 

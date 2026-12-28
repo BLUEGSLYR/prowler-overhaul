@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** [Installation](installation.md) · [Settings](settings.md) · **Controls**
-- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Fury](fury.md) · [Move damage](move-damage.md)
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [Move damage](move-damage.md)
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
 
@@ -12,7 +12,7 @@
 
 # <img src="../media/icons/glove.png" height="44" align="absmiddle" alt="">Controls
 
-Every move of every bias. The same list is in the game: **Mod Options > Prowler Rework > New/Changed content > Controls**. There it follows your [Protection Toggles](settings.md#protection-toggles).
+Every move of every bias. The same list is in the game: **Mod Options > Prowler Rework > New/Changed content > Controls**. There it follows your [moveset toggles](settings.md#protection-toggles).
 
 <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> is the left stick, <img src="../media/icons/btn_minus.png" height="24" align="absmiddle" alt="Minus"> is the Minus button. **New** and **changed** mark what this mod adds or changes.
 
@@ -73,7 +73,7 @@ Every move of every bias. The same list is in the game: **Mod Options > Prowler 
 | Input | What it does |
 |---|---|
 | Support move | Furr-ious: Fury at once |
-| Fury | Getting hit and blocking fill it faster **(changed)** |
+| Fury | Getting hit fills it faster **(changed)** |
 | <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> + <img src="../media/icons/btn_b.png" height="24" align="absmiddle" alt="B"> | Aerial Dodge (in Fury, the first dodge, forward) |
 | Touch monster | Vaulting Cat Wheel (builds up mounting) |
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Side Swing (after landing) |
@@ -107,7 +107,7 @@ Every move of every bias. The same list is in the game: **Mod Options > Prowler 
 
 | Input | What it does |
 |---|---|
-| Meter | Getting hit and blocking fill it faster **(changed)** |
+| Meter | Getting hit fills it faster **(changed)** |
 | <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> + <img src="../media/icons/btn_b.png" height="24" align="absmiddle" alt="B"> | Aerial Dodge (the first dodge, forward) |
 | Touch monster | Vaulting Cat Wheel out of an Aerial Dodge |
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Furr-ious Flurry (weapon drawn) |
@@ -160,7 +160,7 @@ With both [Protection Toggles](settings.md#protection-toggles) on. More about th
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> / <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Throw it **(new)** |
 | Hold <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Dig and charge the throw in one go; let go: throw **(new)** |
 | Hold <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> / <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Charge the throw: faster and stronger **(new)** |
-| Hold <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> + <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R"> | Aim the throw while charging **(new)** |
+| Hold <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R"> | Aim, while you carry or charge it **(new)** |
 | <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> | Turn around while charging **(new)** |
 | <img src="../media/icons/btn_b.png" height="24" align="absmiddle" alt="B"> | Drop it and roll **(new)** |
 | Finds | Tusk, rock, pickaxe, bomb, bone, pebble and more |
@@ -173,7 +173,7 @@ With both [Protection Toggles](settings.md#protection-toggles) on. More about th
 | Hold <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Wrath (whirl): more power with each turn **(new)** |
 | <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> | Walk and steer the whirl **(new)** |
 | Let go | Wrath (slam): ends the whirl **(new)** |
-| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Wrath (whirl) out of most slashes, too **(new)** |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Wrath (whirl) out of slashes, runs, dashes, too **(new)** |
 | Timed <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R">, <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X">+<img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Guard Parry straight into Wrath (slam) **(new)** |
 | <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> + <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Rage Charge Slash (weapon sheathed) **(new)** |
 | Roll, <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> | Dash with the weapon trailing behind **(new)** |
@@ -277,6 +277,8 @@ With both [Protection Toggles](settings.md#protection-toggles) on. More about th
 
 ## <img src="../media/icons/bombing.png" height="36" align="absmiddle" alt="">Bombing
 
+With both [Bombing Toggles](settings.md#bombing-toggles) on. More about these moves: [Bombing](bombing.md).
+
 ### Bias Moves
 
 | Input | What it does |
@@ -376,6 +378,8 @@ With both [Protection Toggles](settings.md#protection-toggles) on. More about th
 
 ## <img src="../media/icons/beast.png" height="36" align="absmiddle" alt="">Beast
 
+With both [Beast Toggles](settings.md#beast-toggles) on. More about these moves: [Beast](beast.md).
+
 ### Beast Form
 
 | Input | What it does |
@@ -388,7 +392,7 @@ With both [Protection Toggles](settings.md#protection-toggles) on. More about th
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Severe Claw Finish (after it, at level 3) |
 | <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Leaping Claws |
 | <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Spinning Claws (hold <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> to charge) |
-| <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R"> | Backflip |
+| <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R"> | Backflip (level 3: counters a hit, <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> finisher) **(new)** |
 | In the air <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Aerial Claws |
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Beast Cat Wheel (in Fury) |
 
@@ -422,6 +426,8 @@ With both [Protection Toggles](settings.md#protection-toggles) on. More about th
 | Input | What it does |
 |---|---|
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Beast Cat Wheel (Beast Form, instead of the Flurry) |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Bite (during the level 3 counter's slashes) **(new)** |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Claw-some Finisher (after the bite) **(new)** |
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Furr-ious Flurry (weapon drawn) |
 | Mash <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> / <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Keep scratching |
 | <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> | Aim the Flurry |

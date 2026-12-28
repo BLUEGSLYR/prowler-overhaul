@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** [Installation](installation.md) · [Settings](settings.md) · [Controls](controls.md)
-- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Fury](fury.md) · [Move damage](move-damage.md)
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [Move damage](move-damage.md)
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · **Credits**
 
@@ -25,6 +25,7 @@ BLUEGSLYR designs the features and movesets, acts the moves out in real life and
 - **Potobc**, author of [GU Rebalanced](https://github.com/Potobc/MHGU-Rebalanced-mod), for help and ideas on the move values.
 - **morerokk**, whose [Monster Hunter Rise Surge Slash port](https://gamebanana.com/mods/753503) was a reference for Protection's swings, and who makes [MHGURecomp](https://github.com/morerokk/MHGURecomp).
 - **Vahrnish**, author of [Realms of Mastery](https://gamebanana.com/mods/756341): the clips on these pages were recorded in its training arena.
+- **Bubblyx86**, author of [MHXX Event Restoration](https://github.com/Bubblyx86/MHXX-events-on-MHGU-Recomp), which brings back the event gear this mod can upgrade.
 - **Fexty12573** for [Forge](https://github.com/Fexty12573/forge).
 - **PurplefinNeptuna** for [Purple-lib](https://gamebanana.com/mods/740376).
 - The tester who drew the stumble after True Felyne Slash.

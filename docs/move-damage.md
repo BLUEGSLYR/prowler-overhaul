@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** [Installation](installation.md) · [Settings](settings.md) · [Controls](controls.md)
-- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Fury](fury.md) · **Move damage**
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · **Move damage**
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
 
@@ -18,6 +18,57 @@ Many of the stronger moves also deal more of your weapon's element and status. T
 
 Palico weapons have new stats as well, from Low Rank to G4: attack, affinity, sharpness, element or defense. More of them are worth using now. That counts for Prowlers and for Palico hunting buddies.
 
+## Melee Attack
+
+### By bias, at level 99
+
+| Move | MV |
+|---|---|
+| Protection | 115 > 125 |
+| Fighting | 115 > 150 |
+| Beast | 121 > 150 |
+| Charisma | 110 > 125 |
+| Bombing | 104 > 125 |
+| Assisting | 99 > 125 |
+| Healing | 99 > 100 |
+| Gathering | 99 > 100 |
+
+From your level. Weapon, skills and food add to it.
+
+## Ranged Attack
+
+### By bias, at level 99
+
+| Move | MV |
+|---|---|
+| Protection | 99 > 100 |
+| Fighting | 110 > 100 |
+| Beast | 93 > 100 |
+| Charisma | 104 > 125 |
+| Bombing | 110 > 125 |
+| Assisting | 115 > 125 |
+| Healing | 99 > 150 |
+| Gathering | 121 > 150 |
+
+From your level. Weapon, skills and food add to it.
+
+## Defense
+
+### By bias, at level 99
+
+| Move | MV |
+|---|---|
+| Protection | 236 > 350 |
+| Fighting | 204 > 275 |
+| Beast | 236 > 275 |
+| Charisma | 204 > 250 |
+| Bombing | 182 > 250 |
+| Assisting | 150 > 250 |
+| Healing | 215 > 250 |
+| Gathering | 129 > 200 |
+
+From your level. Weapon, skills and food add to it.
+
 ## Surge Slash
 
 ### No charge to level 3
@@ -28,7 +79,7 @@ Palico weapons have new stats as well, from Low Rank to G4: attack, affinity, sh
 | Vortex Slash, 2 hits | 28 to 49 |
 | Rising Slash, 4 hits | 45 to 90 |
 | In the air or with the landing | 45 to 90 |
-| Parry Rising, 4 hits (starts at level 1) | 79 to 112 |
+| Parry Rising (starts at level 1) | 71 to 101 |
 | True Felyne Slash, 4 hits (starts at level 1) | 124 to 191 |
 | Rage Charge Slash (in Fury) | 38 to 79 |
 | Wrath (whirl), each turn | 19 to 23 |
@@ -60,7 +111,7 @@ The numbers with One Paw Excavator on.
 | Move | MV |
 |---|---|
 | Lunging Swing | 12 > 16 |
-| Side Swing | unchanged |
+| Side Swing | 12 > 17 |
 | Spinning Swing | 14 > 19 |
 | Overhead Slash | 16 > 19 |
 | Rising Slash | 18 > 20 |
@@ -82,11 +133,11 @@ Protection: with Surge Slash off.
 | Spinning Swing | 14 > 18 |
 | Overhead Slash | 16 > 18 |
 | Rising Slash | 18 > 19 |
-| Cat Wheel | unchanged |
+| Cat Wheel (by hit) | 5 > 12 or 7 |
 | Diving Thrust | unchanged |
 | Jump Attack | unchanged |
 | Boomerang Spin Attack (weapon hit) | 24 > 20 |
-| Bombs | +1 power |
+| Barrel bombs | +1 power |
 
 ## Ranged Biases
 
@@ -94,12 +145,12 @@ Protection: with Surge Slash off.
 
 | Move | MV |
 |---|---|
-| Lunging Swing | unchanged |
-| Side Swing | unchanged |
+| Lunging Swing | 12 > 13 |
+| Side Swing | 12 > 17 |
 | Spinning Swing | 14 > 18 |
 | Overhead Slash | 16 > 18 |
 | Rising Slash | unchanged |
-| Cat Wheel | unchanged |
+| Cat Wheel (by hit) | 5 > 12 or 7 |
 | Diving Thrust | unchanged |
 | Jump Attack | unchanged |
 | Boomerang Spin Attack | unchanged |
@@ -110,20 +161,36 @@ Protection: with Surge Slash off.
 
 | Move | MV |
 |---|---|
-| Throws 1, 2 and 3 | unchanged |
-| Throws with Big Boomerangs | unchanged |
+| Throw 1 | 9 > 12 |
+| Throw 2 | 7 > 14 |
+| Throw 3 | 13 > 17 |
+| Throw 1 with Big Boomerangs | 12 > 15 |
+| Throw 2 with Big Boomerangs | 10 > 18 |
+| Throw 3 with Big Boomerangs | 17 > 20 |
+| Boomerang Spin Attack, boomerang hits | 4 > 9 |
+| The same with Big Boomerangs | 6 > 12 |
+| Charged throw | x1.15 > x1.3 |
+
+### Piercing Boomerangs
+
+| Move | MV |
+|---|---|
 | Piercing hits, throws 1 and 2 | 2 > 5 |
 | Piercing hits, throw 3 | 3 > 5 |
 | Big + piercing hits, throws 1 and 2 | 3 > 6 |
 | Big + piercing hits, throw 3 | 4 > 6 |
-| Charged throw while piercing | x1.15 > x1.3 |
+
+The first hit is the same as a normal throw's. Then:. Healing, Gathering: stronger first hits.
 
 ### Fury
 
 | Move | MV |
 |---|---|
-| Furr-ious Flurry | unchanged |
-| Furr-ious Finisher | unchanged |
+| Furr-ious Flurry, per swing | 7 > 16 |
+| Furr-ious Flurry, the ending | unchanged |
+| Furr-ious Finisher, first 3 hits | 8 > 18 |
+| Furr-ious Finisher, last hit | 30 > 35 |
+| Furr-ious Finisher (Flurry swings) | up to +50% |
 
 ## Charisma
 
@@ -132,7 +199,8 @@ Protection: with Surge Slash off.
 | Move | MV |
 |---|---|
 | Vault Jump Attack (Palico Rally) | unchanged |
-| Bombs | +1 power |
+| Barrel bombs | +1 power |
+| Bias bonus on bombs | x1 > x1.5 |
 
 ## Fighting
 
@@ -159,8 +227,10 @@ Both with Surge Slash off.
 
 | Move | MV |
 |---|---|
-| Third throw | unchanged |
-| Bombs | +1 power |
+| Third throw, the spin before it | unchanged |
+| Third throw, the boomerang | 13 > 17 |
+| Barrel bombs | +1 power |
+| Bias bonus on bombs | x0.9 > x1 |
 
 ## Healing
 
@@ -168,7 +238,8 @@ Both with Surge Slash off.
 
 | Move | MV |
 |---|---|
-| Third throw | unchanged |
+| Third throw, the spin before it | unchanged |
+| Third throw, the boomerang | 13 > 17 |
 | Piercing first hit, throw 1 | 9 > 14 |
 | Piercing first hit, throw 2 | 7 > 16 |
 | Piercing first hit, throw 3 | 13 > 19 |
@@ -176,14 +247,35 @@ Both with Surge Slash off.
 | Big + piercing first hit, throw 2 | 10 > 20 |
 | Big + piercing first hit, throw 3 | 17 > 22 |
 
+### The strongest horns
+
+| Move | MV |
+|---|---|
+| Herb Horn, your Health (others 5 > 15) | 15 > 25 |
+| Health Horn, your Health (others 30 > 45) | 50 > 75 |
+| True Health Horn, your Health (others 50 > 75) | 75 > 110 |
+| Detox Horn, Health | 15 > 25 |
+| Demon Horn, Attack | +10 > +15 |
+| Armor Horn, Defense | +10% > +15% |
+| Cheer Horn, both gauges | x1 > x1.5 |
+
+Every other bias keeps the vanilla numbers.
+
 ## Bombing
 
 ### Bias Moves
 
 | Move | MV |
 |---|---|
-| Adept Dive (<img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> during the adept roll) | NEW: 23 x 3 |
-| Bombs | +1 power |
+| Bomb ride: running into a monster | NEW: 10 |
+| Bomb ride: the kicked bomb | NEW: 1 + 15 |
+| Cat bullet (<img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> on the bomb) | NEW: 23 x 3 |
+| The bomb a cat bullet leaves behind | NEW: 15 |
+| Bomb dunk (<img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> on the bomb, in Fury) | NEW: 25 |
+| Furr-ious Finisher's bomb (Flurry swings) | NEW: 13 to 19 |
+| Barrel bombs | +1 power |
+| Bias bonus on bombs | x1.2 > x2 |
+| New bombs with the Felyne Pyro food | +10% |
 
 ## Gathering
 
@@ -191,7 +283,8 @@ Both with Surge Slash off.
 
 | Move | MV |
 |---|---|
-| Third throw | unchanged |
+| Third throw, the spin before it | unchanged |
+| Third throw, the boomerang | 13 > 17 |
 | Piercing first hit, throw 1 | 9 > 14 |
 | Piercing first hit, throw 2 | 7 > 16 |
 | Piercing first hit, throw 3 | 13 > 19 |
@@ -211,6 +304,7 @@ Both with Surge Slash off.
 | Claw-some Finisher | 10 > 24 |
 | Severe Claw Finish | 4 > 7 |
 | Leaping Claws | 12 > 18 |
+| Each Beast level (3 at most) | +5% damage |
 
 ### Beast Form, per hit
 
@@ -223,6 +317,8 @@ Both with Surge Slash off.
 | Aerial Claws | 6 > 7 |
 | Aerial Claws, last hits | 12 > 15 |
 | Beast Cat Wheel (in Fury) | 4 > 7 |
+| Backflip counter | NEW: 8 x 7, 7 |
+| Backflip counter's bite (in Fury) | NEW: 12 + 16 |
 
 ## Support Moves
 
@@ -230,39 +326,41 @@ Both with Surge Slash off.
 
 | Move | MV |
 |---|---|
-| Felyne Comet | unchanged |
-| Claw Dance | unchanged |
-| Sumo Stomp | unchanged |
-| Chestnut Cannon | unchanged |
-| Shock Tripper | unchanged |
-| Mega Boomerang | unchanged |
-| Rath-of-Meow | unchanged |
-| Burrowing Blow | unchanged |
+| Felyne Comet | Not ours |
+| Claw Dance | Not ours |
+| Sumo Stomp | Not ours |
+| Chestnut Cannon | Not ours |
+| Shock Tripper | Not ours |
+| Mega Boomerang | Not ours |
+| Rath-of-Meow | Not ours |
+| Burrowing Blow | Not ours |
 
 ### Attacks 2
 
 | Move | MV |
 |---|---|
-| Stunt Cannon | unchanged |
-| Iron Transpurrter | unchanged |
-| Explosive Transpurrter | unchanged |
-| Excavator | unchanged |
-| Explosive Roll | unchanged |
-| Pilfer | unchanged |
-| Plunderang | unchanged |
+| Stunt Cannon | Not ours |
+| Iron Transpurrter | Not ours |
+| Explosive Transpurrter | Not ours |
+| Excavator | Not ours |
+| Explosive Roll | Not ours |
+| Pilfer | Not ours |
+| Plunderang | Not ours |
 
-### Bombs
+### Barrel bombs
 
 | Move | MV |
 |---|---|
-| Mini Barrel Bombay | +1 power |
-| Barrel Bombay | +1 power |
-| Big Barrel Bombay | +1 power |
-| Mega Barrel Bombay | +1 power |
-| Giga Barrel Bombay | +1 power |
+| Mini Barrel Bombay | 5 > 9 |
+| Barrel Bombay | 15 > 25 |
+| Big Barrel Bombay | 30 > 45 |
+| Mega Barrel Bombay | unchanged |
+| Giga Barrel Bombay | 100 > 110 |
+| Charisma, Bombing and Assisting | +1 power |
+| How much your attack adds to a bomb | x0.4 > x0.8 |
 
-Only for Charisma, Bombing and Assisting.
+The bias bonus multiplies that part. It is x1, but. x1.5, x2, x1.1. Bombs do the same damage wherever they hit.
 
 ---
 
-[← Fury](fury.md) · [Wiki](README.md) · [Skill slots and lessons →](skill-slots.md)
+[← Support Gauge](support-gauge.md) · [Wiki](README.md) · [Skill slots and lessons →](skill-slots.md)
