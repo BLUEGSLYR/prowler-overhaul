@@ -18,7 +18,7 @@ A new option at the Palico Smithy. It turns a weapon, head or body piece you own
 
 - It costs **60% of the materials** of forging that piece.
 - It upgrades the copy you pick, so your box doesn't fill up with old gear.
-- With [MHXX Event Restoration](https://github.com/Bubblyx86/MHXX-events-on-MHGU-Recomp) installed, its event weapons and armor can be upgraded, too.
+- Compatible with [MHXX Event Restoration](https://github.com/Bubblyx86/MHXX-events-on-MHGU-Recomp) by Bubblyx86: the event weapons and armor from their mod can be upgraded, too.
 - Gear is only locked behind its materials, never behind which quests you've cleared.
 
 ## Crowns

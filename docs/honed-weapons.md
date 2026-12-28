@@ -16,7 +16,7 @@ Event, collab and novelty Palico weapons, like the Wind Waker, the Blanka Fish a
 
 <p align="center"><img src="../media/shot_honing.jpg" alt="Honing a weapon, and the crown icons" width="800"></p>
 
-With the mod [MHXX Event Restoration](https://github.com/Bubblyx86/MHXX-events-on-MHGU-Recomp) installed, 8 more event weapons can be honed.
+Compatible with [MHXX Event Restoration](https://github.com/Bubblyx86/MHXX-events-on-MHGU-Recomp) by Bubblyx86: 8 of the event weapons from their mod can be honed, too.
 
 ## How it works
 

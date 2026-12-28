@@ -25,7 +25,7 @@ BLUEGSLYR designs the features and movesets, acts the moves out in real life and
 - **Potobc**, author of [GU Rebalanced](https://github.com/Potobc/MHGU-Rebalanced-mod), for help and ideas on the move values.
 - **morerokk**, whose [Monster Hunter Rise Surge Slash port](https://gamebanana.com/mods/753503) was a reference for Protection's swings, and who makes [MHGURecomp](https://github.com/morerokk/MHGURecomp).
 - **Vahrnish**, author of [Realms of Mastery](https://gamebanana.com/mods/756341): the clips on these pages were recorded in its training arena.
-- **Bubblyx86**, author of [MHXX Event Restoration](https://github.com/Bubblyx86/MHXX-events-on-MHGU-Recomp), which brings back the event gear this mod can upgrade.
+- **Bubblyx86**, author of [MHXX Event Restoration](https://github.com/Bubblyx86/MHXX-events-on-MHGU-Recomp), the mod that brings back the MHXX event gear. Prowler Overhaul is compatible with it.
 - **Fexty12573** for [Forge](https://github.com/Fexty12573/forge).
 - **PurplefinNeptuna** for [Purple-lib](https://gamebanana.com/mods/740376).
 - The tester who drew the stumble after True Felyne Slash.
