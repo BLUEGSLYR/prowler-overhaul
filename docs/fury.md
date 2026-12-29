@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** [Installation](installation.md) · [Settings](settings.md) · [Controls](controls.md)
-- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · **Fury** · [Support Gauge](support-gauge.md) · [Move damage](move-damage.md)
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Healing](healing.md) · **Fury** · [Support Gauge](support-gauge.md) · [SP mode](sp-mode.md) · [Move damage](move-damage.md)
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
 
@@ -56,7 +56,7 @@ Each Furr-ious Flurry swing that hits makes your next Furr-ious Finisher **5% st
 
 - **Protection:** Wrath replaces Furr-ious Flurry and Finisher, a Guard Parry leads straight into the slam, and there's a Rage Charge Slash out of a run. See [Protection](protection.md#in-fury).
 - **Bombing:** the [Bomb Dunk](bombing.md#riding-the-bomb), and a finisher that ends with a big barrel bomb.
-- **Beast:** the [bite](beast.md#backflip-counter), and a stronger Beast Cat Wheel, 4 > 7 for each hit.
+- **Beast:** [Chomp](beast.md#backflip-counter), and a stronger Beast Cat Wheel, 4 > 7 for each hit.
 - **Fighting:** the Vaulting Cat Wheel hits harder, 5 > 7 for each hit.
 
 ## Want vanilla Fury back?
@@ -65,4 +65,4 @@ Each Furr-ious Flurry swing that hits makes your next Furr-ious Finisher **5% st
 
 ---
 
-[← Beast](beast.md) · [Wiki](README.md) · [Support Gauge →](support-gauge.md)
+[← Healing](healing.md) · [Wiki](README.md) · [Support Gauge →](support-gauge.md)

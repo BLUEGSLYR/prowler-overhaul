@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** [Installation](installation.md) · [Settings](settings.md) · [Controls](controls.md)
-- **Playing a Prowler:** **Protection** · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [Move damage](move-damage.md)
+- **Playing a Prowler:** **Protection** · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Healing](healing.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [SP mode](sp-mode.md) · [Move damage](move-damage.md)
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
 

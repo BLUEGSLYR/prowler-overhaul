@@ -20,8 +20,10 @@ Everything the mod adds or changes, one page for each part. Most of it is in the
 | <img src="../media/icons/pickaxe.png" height="28" align="absmiddle" alt="">[One&nbsp;Paw&nbsp;Excavator](one-paw-excavator.md) | Protection's A button: dig it up, throw it |
 | <img src="../media/icons/bombing.png" height="28" align="absmiddle" alt="">[Bombing](bombing.md) | Ride the bomb, kick it, dunk it |
 | <img src="../media/icons/beast.png" height="28" align="absmiddle" alt="">[Beast](beast.md) | The new animal moveset and Beast Form |
+| <img src="../media/icons/healing.png" height="28" align="absmiddle" alt="">[Healing](healing.md) | The scared little cat, and its new throws |
 | <img src="../media/icons/angry.png" height="28" align="absmiddle" alt="">[Fury](fury.md) | The steam, and how to fill the meter |
-| <img src="../media/icons/healing.png" height="28" align="absmiddle" alt="">[Support&nbsp;Gauge](support-gauge.md) | How each bias fills it, and Healing's horns |
+| <img src="../media/icons/speech.png" height="28" align="absmiddle" alt="">[Support&nbsp;Gauge](support-gauge.md) | How each bias fills it, and Healing's horns |
+| <img src="../media/icons/happy.png" height="28" align="absmiddle" alt="">[SP&nbsp;mode](sp-mode.md) | What it does and how to get it |
 | <img src="../media/icons/up.png" height="28" align="absmiddle" alt="">[Move&nbsp;damage](move-damage.md) | Vanilla and new numbers for every move |
 
 ## Palicos and gear
@@ -47,7 +49,7 @@ Everything the mod adds or changes, one page for each part. Most of it is in the
 ## New here?
 
 1. [Install the mod](installation.md).
-2. Pick a Prowler with **Protection**, **Bombing** or **Beast** bias and read its page: [Protection](protection.md), [Bombing](bombing.md), [Beast](beast.md). They have new movesets.
+2. Pick a Prowler with **Protection**, **Bombing**, **Beast** or **Healing** bias and read its page: [Protection](protection.md), [Bombing](bombing.md), [Beast](beast.md), [Healing](healing.md). They have new movesets.
 3. Look at the [controls](controls.md) of the bias you play.
 4. In the village, visit the Palico Dojo for [Mastery](mastery.md) and the Palico Smithy for [Upgrade Equipment](upgrade-equipment.md).
 

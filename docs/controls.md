@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** [Installation](installation.md) · [Settings](settings.md) · **Controls**
-- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [Move damage](move-damage.md)
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Healing](healing.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [SP mode](sp-mode.md) · [Move damage](move-damage.md)
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
 
@@ -388,11 +388,11 @@ With both [Beast Toggles](settings.md#beast-toggles) on. More about these moves:
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Lunging Claws |
 | 2nd <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Triple Claws |
 | 3rd <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Moonsault Claws |
-| 4th <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Claw-some Finisher (powers you up, 3 levels) |
+| 4th <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Claw-some Finisher (needs the glint, 3 levels) |
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Severe Claw Finish (after it, at level 3) |
 | <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Leaping Claws |
 | <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Spinning Claws (hold <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> to charge) |
-| <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R"> | Backflip (level 3: counters a hit, <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> finisher) **(new)** |
+| <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R"> | Backflip (level 3 + glint: counters a hit) **(new)** |
 | In the air <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Aerial Claws |
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Beast Cat Wheel (in Fury) |
 
@@ -426,8 +426,8 @@ With both [Beast Toggles](settings.md#beast-toggles) on. More about these moves:
 | Input | What it does |
 |---|---|
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Beast Cat Wheel (Beast Form, instead of the Flurry) |
-| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Bite (during the level 3 counter's slashes) **(new)** |
-| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Claw-some Finisher (after the bite) **(new)** |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Chomp (during the level 3 counter's slashes) **(new)** |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Claw-some Finisher (after Chomp) **(new)** |
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Furr-ious Flurry (weapon drawn) |
 | Mash <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> / <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Keep scratching |
 | <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> | Aim the Flurry |

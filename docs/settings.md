@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** [Installation](installation.md) · **Settings** · [Controls](controls.md)
-- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [Move damage](move-damage.md)
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Healing](healing.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [SP mode](sp-mode.md) · [Move damage](move-damage.md)
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
 
@@ -22,7 +22,8 @@
 | **Changelog** | What changed in each release, back to the first one. | |
 | **Protection Toggles** | Turns Protection's new moves on or off. | Both on |
 | **Bombing Toggles** | Turns Bombing's new moves on or off. | Both on |
-| **Beast Toggles** | Turns Beast's new moves on or off. | Both on |
+| **Beast Toggles** | Turns Beast's new moves and the finisher glint on or off. | All on |
+| **Healing Toggles** | Turns Healing's new moves on or off. | On |
 | **Fury** | The steam, and how the meter fills. | Both on |
 | **Mastery before G Rank** | Opens [Mastery](mastery.md) at any rank. | Off |
 | **Upgrade-only equipment** | On: only a Deviant piece's first version can be forged, the later ones are upgrades. Off: forge them all. | On |
@@ -50,6 +51,13 @@ The two are separate, so you can mix them. The in-game controls follow what you 
 |---|---|---|
 | **Backflip Counter** | At Beast level 3, the backflip answers a hit with slashes | The original backflip, with its longer safety |
 | **New Moveset** | The new [animal moves](beast.md) | The original animations |
+| **Finisher Glint** | Claw-some Finisher and the counter need the [glint](beast.md#finisher-glint) | Both work any time |
+
+## Healing Toggles
+
+| Switch | On | Off |
+|---|---|---|
+| **New Moveset** | The new [scared animations](healing.md) | The original animations |
 
 ## Fury
 

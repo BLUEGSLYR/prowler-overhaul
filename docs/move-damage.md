@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** [Installation](installation.md) · [Settings](settings.md) · [Controls](controls.md)
-- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · **Move damage**
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · [Beast](beast.md) · [Healing](healing.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [SP mode](sp-mode.md) · **Move damage**
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
 
@@ -267,12 +267,12 @@ Every other bias keeps the vanilla numbers.
 
 | Move | MV |
 |---|---|
-| Bomb ride: running into a monster | NEW: 10 |
-| Bomb ride: the kicked bomb | NEW: 1 + 15 |
-| Cat bullet (<img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> on the bomb) | NEW: 23 x 3 |
+| Shot-put (<img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> on the bomb) | NEW: 1 + 23 |
+| Cat bullet (<img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> on the bomb) | NEW: 18 x 3 |
 | The bomb a cat bullet leaves behind | NEW: 15 |
-| Bomb dunk (<img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> on the bomb, in Fury) | NEW: 25 |
-| Furr-ious Finisher's bomb (Flurry swings) | NEW: 13 to 19 |
+| Bomb Dunk (<img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> on the bomb, in Fury) | NEW: 26 |
+| Bomb Dunk, damage to parts | x3 |
+| Furr-ious Finisher's bomb (Flurry swings) | NEW: 20 to 30 |
 | Barrel bombs | +1 power |
 | Bias bonus on bombs | x1.2 > x2 |
 | New bombs with the Felyne Pyro food | +10% |
@@ -318,7 +318,8 @@ Every other bias keeps the vanilla numbers.
 | Aerial Claws, last hits | 12 > 15 |
 | Beast Cat Wheel (in Fury) | 4 > 7 |
 | Backflip counter | NEW: 8 x 7, 7 |
-| Backflip counter's bite (in Fury) | NEW: 12 + 16 |
+| Chomp (backflip counter, in Fury) | NEW: 12 + 16 |
+| Chomp, damage to parts | x4 |
 
 ## Support Moves
 
@@ -363,4 +364,4 @@ The bias bonus multiplies that part. It is x1, but. x1.5, x2, x1.1. Bombs do the
 
 ---
 
-[← Support Gauge](support-gauge.md) · [Wiki](README.md) · [Skill slots and lessons →](skill-slots.md)
+[← SP mode](sp-mode.md) · [Wiki](README.md) · [Skill slots and lessons →](skill-slots.md)

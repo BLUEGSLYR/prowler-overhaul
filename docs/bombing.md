@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** [Installation](installation.md) · [Settings](settings.md) · [Controls](controls.md)
-- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · **Bombing** · [Beast](beast.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [Move damage](move-damage.md)
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · **Bombing** · [Beast](beast.md) · [Healing](healing.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [SP mode](sp-mode.md) · [Move damage](move-damage.md)
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
 
@@ -22,12 +22,10 @@ Dodge a hit just in time with <img src="../media/icons/btn_b.png" height="24" al
 
 | Button | Move | MV |
 |---|---|---|
-| <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | **Shot-put.** Kicks the bomb away. It goes off on the first thing it hits. | 1 + 15 |
-| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | **Cat bullet.** Blows the bomb up and fires you ahead, weapon first. It takes the Adept Dive's place. | 23 for each hit, up to 3 hits, and 15 for the bomb |
-| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> in Fury | **Bomb Dunk.** Bounces the bomb up and slams it down on the monster, even a flying one. The blast throws you far back. | 25 |
+| <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | **Shot-put.** Kicks the bomb away. It goes off on the first thing it hits. | 1 + 23 |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | **Cat bullet.** Blows the bomb up and fires you ahead, weapon first. It takes the Adept Dive's place. | 18 for each hit, up to 3 hits, and 15 for the bomb |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> in Fury | **Bomb Dunk.** Bounces the bomb up and slams it down on the monster, even a flying one. It staggers and breaks parts easily: parts take x3 the damage. The blast throws you far back. | 26 |
 | <img src="../media/icons/btn_b.png" height="24" align="absmiddle" alt="B"> | Hop off. The bomb rolls on and goes off. | 15 |
-
-Running into a monster on the bomb deals 10.
 
 <p align="center"><img src="../media/bomb_ride_dunk.gif" alt="Dodge, ride the bomb, dunk it"></p>
 
@@ -41,7 +39,7 @@ Running into a monster on the bomb deals 10.
 
 ## Furr-ious Finisher
 
-It ends by throwing a big barrel bomb instead of the last slam, MV 13, up to 19 with the [Flurry bonus](fury.md#furr-ious-finisher). The blast knocks you back a bit.
+It ends by throwing a big barrel bomb instead of the last slam, MV 20, up to 30 with the [Flurry bonus](fury.md#furr-ious-finisher). The blast knocks you back a bit.
 
 ## Diving Thrust
 

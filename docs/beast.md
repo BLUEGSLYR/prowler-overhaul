@@ -4,7 +4,7 @@
 <summary><b>All wiki pages</b></summary>
 
 - **Getting started:** [Installation](installation.md) · [Settings](settings.md) · [Controls](controls.md)
-- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · **Beast** · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [Move damage](move-damage.md)
+- **Playing a Prowler:** [Protection](protection.md) · [One Paw Excavator](one-paw-excavator.md) · [Bombing](bombing.md) · **Beast** · [Healing](healing.md) · [Fury](fury.md) · [Support Gauge](support-gauge.md) · [SP mode](sp-mode.md) · [Move damage](move-damage.md)
 - **Palicos and gear:** [Skill slots and lessons](skill-slots.md) · [Mastery](mastery.md) · [Upgrade Equipment](upgrade-equipment.md) · [Honed weapons](honed-weapons.md)
 - **Help and more:** [Playing online](online.md) · [Troubleshooting and known issues](troubleshooting.md) · [Reporting bugs and feedback](reporting-bugs.md) · [What's planned](roadmap.md) · [Credits](credits.md)
 
@@ -34,22 +34,34 @@ Walking off ledges, getting hit, items and support moves still look like before.
 
 Beast Form keeps its own moves, but it got stronger:
 - Each Beast level adds **5% damage**.
-- A Claw-some Finisher that hits adds **10 seconds** of Beast Form.
+- A Claw-some Finisher that hits adds **5 seconds** of Beast Form.
+
+## Finisher glint
+
+Claw-some Finisher has to be earned. Your hits in Beast Form charge up a white-red glint. When it's ready, it sweeps in from the left, flares up with a sound and stays at your right shoulder.
+
+- **Without the glint**, the 4th <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> starts the combo over, and there is no backflip counter.
+- **Getting the next level** uses it up. If the Claw-some Finisher misses, or you're knocked out of it before the level comes, you keep the glint.
+- At level 3, a Claw-some Finisher that **hits** uses it up.
+- Each Beast level needs more hits than the one before.
+- At **level 3** the glint slowly drains, and it looks weaker the less is left. Keep hitting to hold on to it.
+
+You can turn the glint off, see [Beast Toggles](settings.md#beast-toggles). Then the finisher and the counter work any time.
 - Most of its moves have [new MVs](move-damage.md#beast).
 
 ## Backflip counter
 
-At Beast level 3, a hit that meets the **start** of the backflip does nothing. Your Prowler answers with 8 slashes. Then:
+At Beast level 3, with the [glint](#finisher-glint), a hit that meets the **start** of the backflip does nothing. Your Prowler answers with 8 slashes. Then:
 
 | Button | Move |
 |---|---|
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> during the slashes | **Claw-some Finisher** |
-| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> during the slashes, in Fury | **Bite.** A cut, then a crunch that can stun. Aim it with the <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick">. |
-| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> again in the skid after the bite | **Claw-some Finisher** |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> during the slashes, in Fury | **Chomp.** A cut, then a crunch that can stun. It staggers and breaks parts well: parts take x4 the damage. Aim it with the <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick">. |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> again in the skid after Chomp | **Claw-some Finisher** |
 
-<p align="center"><img src="../media/beast_counter_bite.gif" alt="The end of the counter's slashes, then the bite in Fury"></p>
+<p align="center"><img src="../media/beast_counter_bite.gif" alt="The end of the counter's slashes, then Chomp in Fury"></p>
 
-Right after the hit you counter, hits hurt again, but you don't flinch. The rest of the level 3 backflip isn't safe, so time it.
+You're safe for half a second after the hit you counter, up to about the first slash. After that hits hurt again, but you don't flinch, not even in the skid. The rest of the level 3 backflip isn't safe, so time it.
 
 ## All controls
 
@@ -63,11 +75,11 @@ With both Beast Toggles on:
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Lunging Claws |
 | 2nd <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Triple Claws |
 | 3rd <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Moonsault Claws |
-| 4th <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Claw-some Finisher (powers you up, 3 levels) |
+| 4th <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Claw-some Finisher (needs the glint, 3 levels) |
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Severe Claw Finish (after it, at level 3) |
 | <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Leaping Claws |
 | <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Spinning Claws (hold <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> to charge) |
-| <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R"> | Backflip (level 3: counters a hit, <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> finisher) **(new)** |
+| <img src="../media/icons/btn_r.png" height="24" align="absmiddle" alt="R"> | Backflip (level 3 + glint: counters a hit) **(new)** |
 | In the air <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Aerial Claws |
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Beast Cat Wheel (in Fury) |
 
@@ -101,8 +113,8 @@ With both Beast Toggles on:
 | Input | What it does |
 |---|---|
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Beast Cat Wheel (Beast Form, instead of the Flurry) |
-| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Bite (during the level 3 counter's slashes) **(new)** |
-| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Claw-some Finisher (after the bite) **(new)** |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Chomp (during the level 3 counter's slashes) **(new)** |
+| <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> | Claw-some Finisher (after Chomp) **(new)** |
 | <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> + <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Furr-ious Flurry (weapon drawn) |
 | Mash <img src="../media/icons/btn_x.png" height="24" align="absmiddle" alt="X"> / <img src="../media/icons/btn_a.png" height="24" align="absmiddle" alt="A"> | Keep scratching |
 | <img src="../media/icons/btn_stick.png" height="24" align="absmiddle" alt="Left stick"> | Aim the Flurry |
@@ -112,4 +124,4 @@ With both Beast Toggles on:
 
 ---
 
-[← Bombing](bombing.md) · [Wiki](README.md) · [Fury →](fury.md)
+[← Bombing](bombing.md) · [Wiki](README.md) · [Healing →](healing.md)
