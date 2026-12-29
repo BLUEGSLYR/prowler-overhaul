@@ -1,5 +1,56 @@
 # Changelog
 
+## Alpha 0.0.11
+
+### Healing, scared stiff
+
+Healing has a whole new set of animations! It's a scared little cat now: it tiptoes, flinches and trips, and its hits land by accident.
+
+- That goes for the boomerangs, too: all three throws, the Boomerang Spin Attack and the dive.
+- The third throw is faster than before.
+- Same buttons, same damage per hit. You can guard sooner after moves: as soon as you can roll.
+- Getting hit, items and support moves still look like before.
+- Healing Toggles can turn it off.
+
+### Beast's finisher glint
+
+Claw-some Finisher has to be earned now. Your hits in Beast Form charge up a glint. It sweeps in from the left, flares up and stays at your right shoulder: the finisher is ready.
+
+- Without the glint, the 4th X starts the combo over, and there's no backflip counter.
+- Getting the next level uses it up. If you're knocked out of the finisher before that, you keep it.
+- Each Beast level needs more hits, and at level 3 the glint slowly drains.
+- Beast Toggles can turn it off.
+
+### SP mode
+
+- Your knocked-out Palicos recover twice as fast while you're in SP mode, for Hunters and Prowlers.
+- SP Mode is a topic in the guide now: what it does, how to turn it on and how long it lasts.
+
+### Balance
+
+- The new attack and defense by bias count for all your Palicos now: Prowlers, hunting buddies, and what the Palico lists show.
+- Protection: The Guard Parry needs better timing: 14 frames from raising the guard, was 18.
+- Beast Form deals less element and status, except for its finisher. A Claw-some Finisher that hits adds 5 seconds, was 10.
+- Beast: The counter's bite in Fury is called Chomp now. It staggers and breaks parts more easily: parts take x4 its damage.
+
+### Beast's counter
+
+- The backflip counter keeps you safe longer: half a second after the hit you counter, was 0.2.
+- You don't flinch in the whole skid after it, was only its first part.
+
+### Bombing's bombs
+
+- Stronger bombs: Bomb Dunk 25 > 26, shot-put 1 + 15 > 1 + 23, the Furr-ious Finisher's bomb 13 to 19 > 20 to 30.
+- The Bomb Dunk staggers monsters and breaks parts much more easily: parts take x3 its damage.
+- Cat bullet 23 > 18 per hit.
+
+### Fixes
+
+- Copies of the same Palico lost their equipped skills on every load. Each copy keeps its own now.
+- Fury's steam comes out of the ground while your Prowler is buried.
+- Beast: The trails of the jump attack, the Boomerang Spin Attack and the dive after a boomerang follow the weapon.
+- Beast: You can guard sooner after the new moves: as soon as you can roll. The guard turns to where you hold the stick.
+
 ## Alpha 0.0.10
 
 ### Beast, gone wild

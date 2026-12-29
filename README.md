@@ -23,9 +23,11 @@ Prowler Overhaul makes playing as a Prowler a full way to play MHGU, from Low Ra
 | <img src="media/icons/protection.png" height="28" align="absmiddle" alt="">**[Protection](docs/protection.md)** | A whole new moveset: slow, heavy swings you can charge, a parry with its own follow-ups, and a whirl for Fury. |
 | <img src="media/icons/pickaxe.png" height="28" align="absmiddle" alt="">**[One&nbsp;Paw&nbsp;Excavator](docs/one-paw-excavator.md)** | Dig up a tusk, a rock, a bomb or even pants, carry it around and throw it. |
 | <img src="media/icons/bombing.png" height="28" align="absmiddle" alt="">**[Bombing](docs/bombing.md)** | Dodge onto a rolling bomb, then kick it, ride its blast or dunk it on the monster. |
-| <img src="media/icons/beast.png" height="28" align="absmiddle" alt="">**[Beast](docs/beast.md)** | It fights like an animal now, with a counter and a bite in Beast Form. |
+| <img src="media/icons/beast.png" height="28" align="absmiddle" alt="">**[Beast](docs/beast.md)** | It fights like an animal now, with a counter and Chomp, a big bite, in Beast Form. |
+| <img src="media/icons/healing.png" height="28" align="absmiddle" alt="">**[Healing](docs/healing.md)** | A scared little cat that trips over its own weapon, with new boomerang throws. |
 | <img src="media/icons/angry.png" height="28" align="absmiddle" alt="">**[Fury](docs/fury.md)** | Steam shows the hidden meter, and how fast it fills depends on how you fight. |
-| <img src="media/icons/healing.png" height="28" align="absmiddle" alt="">**[Support&nbsp;Gauge](docs/support-gauge.md)** | Every bias fills it in its own way, and Healing plays the strongest horns. |
+| <img src="media/icons/happy.png" height="28" align="absmiddle" alt="">**[SP&nbsp;mode](docs/sp-mode.md)** | What it does, how to get it, and faster recovery for knocked-out Palicos. |
+| <img src="media/icons/speech.png" height="28" align="absmiddle" alt="">**[Support&nbsp;Gauge](docs/support-gauge.md)** | Every bias fills it in its own way, and Healing plays the strongest horns. |
 | <img src="media/icons/felyne.png" height="28" align="absmiddle" alt="">**[Skill&nbsp;slots](docs/skill-slots.md)** | Up to 12 skills, and twice the lesson slots. |
 | <img src="media/icons/book.png" height="28" align="absmiddle" alt="">**[Mastery](docs/mastery.md)** | Teach a Palico any skill or support move, DLC skills included. |
 | <img src="media/icons/hammer.png" height="28" align="absmiddle" alt="">**[Upgrade&nbsp;Equipment](docs/upgrade-equipment.md)** | Turn a piece you own into the next one on its line. |
