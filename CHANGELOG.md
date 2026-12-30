@@ -1,5 +1,11 @@
 # Changelog
 
+## Alpha 0.0.12
+
+### Fixes
+
+- The endless loading screen. A sound list of the mod had a wrong number in it, and that could freeze the game while it loads an area with Palicos. Alpha 0.0.7 to 0.0.11 have the bug, so please update.
+
 ## Alpha 0.0.11
 
 ### Healing, scared stiff
